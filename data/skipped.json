@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "count": 75,
+ "count": 77,
  "jobs": [
   {
    "id": "jobbank-51006145",
@@ -288,6 +288,18 @@
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
    "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "hydro-ottawa-R005222-1",
+   "title": "Project Engineer",
+   "employer": "Hydro Ottawa",
+   "url": "https://hydroottawa.wd3.myworkdayjobs.com/hydro_ottawa_careersite/job/Ottawa-ON-Canada/Project-Engineer_R005222-1",
+   "source": "Hydro Ottawa",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "skip": "P.Eng required",
    "description": ""
   },
   {
@@ -776,6 +788,18 @@
    "employer": "Method4 Engineering Inc",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50815781",
    "source": "Job Bank",
+   "posted": "2026-11-27",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "skip": "3+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "hydro-ottawa-R005013-1",
+   "title": "Customer Experience and Process Improvement Analyst",
+   "employer": "Hydro Ottawa",
+   "url": "https://hydroottawa.wd3.myworkdayjobs.com/hydro_ottawa_careersite/job/Ottawa-ON-Canada/Customer-Experience-and-Process-Improvement-Analyst_R005013-1",
+   "source": "Hydro Ottawa",
    "posted": "2026-11-27",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
