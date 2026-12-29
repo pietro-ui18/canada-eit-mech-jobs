@@ -24,7 +24,125 @@ Most job boards make you read every posting to find out whether it wants a licen
 
 <!-- JOBS:START -->
 
-No jobs yet. Run the **Update jobs** workflow (Actions tab) once to fill this in.
+**52 open postings** · 1 say EITs are welcome · updated 2026-12-29
+
+| Field | Open jobs | Full list |
+| --- | --- | --- |
+| **Jobs that say EITs are welcome** | 1 | [jobs/eit-welcome.md](jobs/eit-welcome.md) |
+| Mechanical engineer & EIT roles | 10 | [jobs/mechanical-general.md](jobs/mechanical-general.md) |
+| Design, product & aerospace | 25 | [jobs/design-product.md](jobs/design-product.md) |
+| Manufacturing & process | 11 | [jobs/manufacturing-process.md](jobs/manufacturing-process.md) |
+| Reliability, maintenance & integrity | 10 | [jobs/reliability-maintenance.md](jobs/reliability-maintenance.md) |
+| Piping, pressure equipment & energy | 3 | [jobs/piping-pressure-energy.md](jobs/piping-pressure-energy.md) |
+| HVAC & building mechanical | 4 | [jobs/hvac-building.md](jobs/hvac-building.md) |
+| Project, field service & test | 1 | [jobs/project-field-test.md](jobs/project-field-test.md) |
+
+A job can sit in more than one field, so the fields add up to more than the total.
+
+By province: Ontario 18 · Quebec 14 · British Columbia 7 · Nova Scotia 5 · Alberta 4 · Manitoba 1 · Northwest Territories 1 · Saskatchewan 1 · Various locations 1
+
+### Mechanical engineer & EIT roles
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [mechanical engineering equipment designer](https://www.jobbank.gc.ca/jobsearch/jobposting/50989278) | Consulab Educatech inc. | Québec, QC | ~$56k/yr | – | Not stated | 2026-12-25 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50922484) | Valwell Technologies | Edmonton, AB | ~$57k/yr | – | EIT welcome | 2026-12-14 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50922363) | ConeTec Investigations | Burnaby, BC | ~$85k/yr | 2+ yrs | Not stated | 2026-12-14 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50921703) | Groupe ACE | Lévis, QC | ~$75k/yr | – | Not stated | 2026-12-14 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50921634) | SaskEnergy REGINA-Victoria Ave | Regina, SK | ~$82k/yr | – | Not stated | 2026-12-14 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50921617) | Groupe ACE | Sainte-Brigitte-des-Saults, QC | ~$85k/yr | – | Not stated | 2026-12-14 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50903340) | EME Engineering Inc. | Vaughan, ON | ~$60k/yr | – | Not stated | 2026-12-11 |
+| [mechanical engineer, projects](https://www.jobbank.gc.ca/jobsearch/jobposting/50900065) | Arjo | Magog, QC | ~$75k/yr | – | Not stated | 2026-12-11 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51004887) | Cementation Canada | North Bay, ON | ~$95k/yr | – | Not stated | 2026-12-07 |
+| [mechanical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51002698) | Cementation Canada | North Bay, ON | ~$150k/yr | – | Not stated | 2026-12-07 |
+
+[Open this field on its own page →](jobs/mechanical-general.md)
+
+### Design, product & aerospace
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [mechanical engineering equipment designer](https://www.jobbank.gc.ca/jobsearch/jobposting/50989278) | Consulab Educatech inc. | Québec, QC | ~$56k/yr | – | Not stated | 2026-12-25 |
+| [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50986969) | Perimeter Aviation LP | Winnipeg, MB | ~$76k/yr | 2+ yrs | Not stated | 2026-12-24 |
+| [robotics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50986115) | AutomaTech Robotik | Saint-Apollinaire, QC (hybrid) | ~$65k/yr | 1+ yrs | Not stated | 2026-12-24 |
+| [aircraft painter](https://www.jobbank.gc.ca/jobsearch/jobposting/50985516) | IMP Aerospace and Defence | Halifax, NS | ~$37k/yr | – | Not stated | 2026-12-24 |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50983046) | STL Engineering | Kanata, ON | ~$92k/yr | 2+ yrs | Not stated | 2026-12-23 |
+| [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51012142) | Burnout Brands | Abbotsford, BC | ~$70k/yr | – | Not stated | 2026-12-22 |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50978961) | Commercial Truck Equipment Co. | Delta, BC | ~$70k/yr | 1+ yrs | Check posting | 2026-12-22 |
+| [aerospace engineer, structures](https://www.jobbank.gc.ca/jobsearch/jobposting/50965989) | IMP Aerospace and Defence | Halifax, NS | ~$66k/yr | – | Not stated | 2026-12-20 |
+| [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50941633) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-17 |
+| [robotics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935940) | Automatech robotik inc. | Saint-Apollinaire, QC | ~$65k/yr | – | Not stated | 2026-12-16 |
+| [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50935443) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-16 |
+| [aerospace engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935434) | IMP Aerospace and Defence | Halifax, NS | ~$66k/yr | – | P.Eng not required | 2026-12-16 |
+| [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50922132) | Great Slave Helicopters 2018 Ltd. | Yellowknife, NT | ~$105k/yr | 2+ yrs | Not stated | 2026-12-14 |
+| [Mechanical Designer/Engineer](https://veralto.wd1.myworkdayjobs.com/TrojanJobs/job/London-Ontario-Canada/Mechanical-Designer-Engineer_R10269562-1) | Trojan Technologies | London, ON | – | – | Not stated | 2026-12-11 |
+| [aerospace engineer, structures](https://www.jobbank.gc.ca/jobsearch/jobposting/50900552) | IMP Aerospace and Defence | Halifax, NS | ~$66k/yr | – | Not stated | 2026-12-11 |
+
+[All 25 in this field →](jobs/design-product.md)
+
+### Manufacturing & process
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50994320) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-26 |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50982130) | Donmac Precision Machining Inc. | Foxboro, ON | ~$49k/yr | – | Not stated | 2026-12-23 |
+| [industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50968278) | EllisDon | Mississauga, ON | ~$75k/yr | – | Not stated | 2026-12-20 |
+| [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985205) | Astra North Infoteck Inc. | Mississauga, ON | ~$120k/yr | – | Not stated | 2026-12-17 |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50939221) | Parklane Mechanical Acoustics | Oakville, ON | ~$85k/yr | – | Not stated | 2026-12-16 |
+| [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935946) | Automatech robotik inc. | Saint-Apollinaire, QC | ~$60k/yr | – | Not stated | 2026-12-16 |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50933256) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-15 |
+| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50997132) | City of Calgary | Calgary, AB | ~$100k/yr | – | Check posting | 2026-12-14 |
+| [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50974173) | Mercor | Toronto, ON | ~$58k/yr | – | Not stated | 2026-12-13 |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50882319) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-08 |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50876105) | Royal Laser MFG | Toronto, ON | ~$39k/yr | – | Not stated | 2026-12-07 |
+
+[Open this field on its own page →](jobs/manufacturing-process.md)
+
+### Reliability, maintenance & integrity
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [machinery salesperson](https://www.jobbank.gc.ca/jobsearch/jobposting/51004990) | GROUPE VOYER | Rimouski, QC | ~$37k/yr | Entry | Not stated | 2026-12-28 |
+| [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50986969) | Perimeter Aviation LP | Winnipeg, MB | ~$76k/yr | 2+ yrs | Not stated | 2026-12-24 |
+| [plant engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50968607) | Bunge North America | Hamilton, ON | $88,032.00 | 1+ yrs | Not stated | 2026-12-20 |
+| [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50941633) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-17 |
+| [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50935443) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-16 |
+| [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50922132) | Great Slave Helicopters 2018 Ltd. | Yellowknife, NT | ~$105k/yr | 2+ yrs | Not stated | 2026-12-14 |
+| [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50894701) | Cascade Aerospace Inc. | Abbotsford, BC | ~$48k/yr | – | Not stated | 2026-12-10 |
+| [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50842696) | Ontario Public Service | Sault Ste. Marie, ON | ~$113k/yr | – | Not stated | 2026-11-30 |
+| [AME (aircraft maintenance engineer), rotorcraft](https://www.jobbank.gc.ca/jobsearch/jobposting/50792423) | Fireweed Helicopters Ltd. | Various locations (on the road) | ~$100k/yr | 1+ yrs | Not stated | 2026-11-24 |
+| [aerospace reliability specialist](https://www.jobbank.gc.ca/jobsearch/jobposting/50742160) | SII Canada | Montréal, QC | ~$110k/yr | 2+ yrs | Not stated | 2026-11-16 |
+
+[Open this field on its own page →](jobs/reliability-maintenance.md)
+
+### Piping, pressure equipment & energy
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [cryogenics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50998386) | Nord Quantique | Sherbrooke, QC | ~$105k/yr | 2+ yrs | Not stated | 2026-12-27 |
+| [cryogenics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50881061) | Nord Quantique | Sherbrooke, QC | ~$102k/yr | – | Not stated | 2026-12-08 |
+| [System Architect – Brake and Thermal HIL](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/System-Architect---Brake-and-Thermal-HIL_JR-202621746) | General Motors | Oshawa, ON (hybrid) | – | – | Not stated | 2026-12-03 |
+
+[Open this field on its own page →](jobs/piping-pressure-energy.md)
+
+### HVAC & building mechanical
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50983046) | STL Engineering | Kanata, ON | ~$92k/yr | 2+ yrs | Not stated | 2026-12-23 |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50978961) | Commercial Truck Equipment Co. | Delta, BC | ~$70k/yr | 1+ yrs | Check posting | 2026-12-22 |
+| [Mechanical Designer/Engineer](https://veralto.wd1.myworkdayjobs.com/TrojanJobs/job/London-Ontario-Canada/Mechanical-Designer-Engineer_R10269562-1) | Trojan Technologies | London, ON | – | – | Not stated | 2026-12-11 |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50807538) | Fluid Biomed Inc. | Calgary, AB | ~$110k/yr | 2+ yrs | Not stated | 2026-11-26 |
+
+[Open this field on its own page →](jobs/hvac-building.md)
+
+### Project, field service & test
+
+| Job | Employer | Location | Salary | Experience | Licence | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [sales engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50978969) | Precise Pipe | Richmond, BC | ~$60k/yr | – | Not stated | 2026-12-22 |
+
+[Open this field on its own page →](jobs/project-field-test.md)
 
 <!-- JOBS:END -->
 
