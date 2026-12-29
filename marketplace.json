@@ -1,0 +1,14 @@
+{
+  "name": "canada-eit-mech-jobs",
+  "description": "Junior mechanical engineering and EIT jobs in Canada (no P.Eng required), refreshed daily, with a resume-matching skill.",
+  "owner": {
+    "name": "Mariana Arpini Vieira"
+  },
+  "plugins": [
+    {
+      "name": "canada-eit-mech-jobs",
+      "source": "./plugin",
+      "description": "Match your resume to open junior mechanical and EIT jobs in Canada."
+    }
+  ]
+}

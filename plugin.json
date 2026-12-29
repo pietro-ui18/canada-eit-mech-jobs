@@ -1,0 +1,9 @@
+{
+  "name": "canada-eit-mech-jobs",
+  "version": "0.1.0",
+  "description": "Match your resume to open junior mechanical engineering and EIT jobs in Canada (no P.Eng required), refreshed daily. Your resume is only read from disk; the project never uploads it.",
+  "homepage": "https://github.com/arpinivieira/canada-eit-mech-jobs",
+  "repository": "https://github.com/arpinivieira/canada-eit-mech-jobs",
+  "license": "MIT",
+  "keywords": ["jobs", "canada", "mechanical-engineering", "eit", "engineer-in-training", "entry-level", "resume", "job-search"]
+}

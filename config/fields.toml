@@ -1,0 +1,183 @@
+# What this repo tracks: junior mechanical engineering jobs, and any engineering
+# job open to an engineer-in-training (EIT).
+#
+# A job goes through these steps. The title steps run on every search result;
+# the posting steps run once the full posting has been read.
+#
+#   1. Title:   leave out software/IT, trades and technicians, students and
+#               interns, senior and licensed ("P.Eng") titles, and titles that
+#               name another discipline ("civil engineer").
+#   2. Title:   sort what is left into the fields below.
+#   3. Posting: skip it if it requires a P.Eng, or asks for more than
+#               `max_years` years of experience.
+#   4. Posting: a broad title ("Project Engineer") is kept only if the posting
+#               mentions mechanical engineering.
+#
+# All patterns are regular expressions matched against the lower-cased title.
+# Use \b around short words so that "mechanic" can never match "mechanical".
+# (TOML 'single quotes' keep the backslashes as they are.)
+
+[level]
+# Skip a posting that asks for more experience than this (years).
+max_years = 2
+
+# Never junior. Skipped outright.
+senior_titles = [
+  '\bsenior\b', '\bsr\b', '\blead\b', 'principal', '\bstaff\b', 'manager', 'director', 'head of', 'chief',
+  'superintendent', 'supervisor', 'president', '\bvp\b', 'expert', 'fellow',
+]
+
+# A rung on a ladder or a licence in the title. Skipped unless the title also says EIT
+# ("Engineer in Training II" is still an EIT job; "Mechanical Engineer II" is not).
+level_titles = [
+  '\bii\b', '\biii\b', '\biv\b', '\b(engineer|designer|analyst)\s*[2-5]\b', '\blevel\s*[2-5]\b', 'intermediate',
+  '\bpeng\b', 'professional engineer', 'licen[cs]ed', 'registered',
+]
+
+# Students and interns. The EIT path starts after graduation, so co-ops and summer
+# jobs are left out. Delete a pattern here if you want them.
+student_titles = ['\bintern(ship)?s?\b', '\bco-?op\b', 'student', 'summer', 'work term', 'placement', 'stagiaire']
+
+[mechanical]
+# Titles that name mechanical work outright. They also override a named discipline,
+# so "civil / mechanical engineer" is kept.
+title = [
+  'mechanical', 'm[ée]canique', '\bmech\b', 'hvac', 'piping', 'rotating', 'mechatronic', 'machine design',
+  'pressure (vessel|equipment)', 'boiler',
+]
+# Titles that are mechanical in practice. Any other engineering title ("project engineer",
+# "process engineer", "engineer in training") is kept only if the posting itself mentions mechanical.
+friendly = [
+  'machin', 'tooling', 'thermal', 'fluid', 'design', 'product', 'reliability', 'maintenance', 'facilit',
+  'equipment', 'plant engineer', 'aerospace', 'aircraft', 'robot', 'turbine', 'pipeline', 'integrity',
+  'inspection', 'manufacturing', 'cryogenic', 'fabrication', 'asset',
+]
+# What counts as a posting "mentioning mechanical".
+text = ['mechanical', 'm[ée]canique', 'hvac', 'mechatronic']
+
+[exclude]
+# Not engineering jobs for an EIT at all.
+titles = [
+  # software, IT and data
+  'software', 'developer', 'programmer', '\bweb\b', 'full.?stack', 'front.?end', 'back.?end', 'devops', '\bit\b',
+  'information technology', 'cyber', 'network', 'database', 'salesforce', '\bsap\b', '\berp\b', 'cloud',
+  'data engineer', 'machine learning', '\btester\b', 'help ?desk', 'site reliability', 'firmware', 'embedded',
+  # trades, technicians and operators (the EIT path is for engineers; delete 'technician' and
+  # 'technologist' below if you want technologist roles too)
+  '\boperators?\b', 'labou?rer', 'driver', 'cleaner', 'warehouse', 'helper', '\bcook\b', '\bmechanics?\b',
+  'millwright', 'welder', 'machinist', 'technician', 'technologist', 'technologue', 'apprentice', 'installer',
+  'electrician', 'plumber', 'pipefitter', 'journey', 'carpenter', 'foreman', 'draft',
+  'stationary engineer', 'power engineer', 'locomotive', 'marine engineer', 'sound engineer', 'audio',
+  'operating engineer',
+  # unrelated jobs that share words with engineering titles
+  'dependency', 'addiction', 'automotive (service|sales|technician|body|parts)', 'appliance', 'beauty', '\bhair',
+  '\bnail', 'esthetic', 'dental', 'pharmacy', 'veterinary', 'recruit', 'accountant', 'nurse',
+]
+# A title that names another discipline is left out, unless it also names mechanical work.
+other_disciplines = [
+  'civil', 'structural', 'geotechnical', 'geolog', 'geoscien', 'electrical', 'electronic', 'chemical',
+  'environmental', 'mining', '\bmine\b', 'petroleum', 'reservoir', 'drilling', 'completions?', 'biomedical',
+  'instrumentation', 'control systems?', '\bcontrols\b', 'telecom', 'transportation', 'traffic', 'bridge',
+  'water', 'sewer', 'municipal', 'land development', 'survey', 'protection and control', 'power systems',
+  'architectur', 'acoustic', '\bdams?\b',
+]
+
+# ---------------------------------------------------------------------------
+# Fields. A job can land in more than one.
+#   titles    patterns matched against the title
+#   keywords  searches sent to Job Bank. Keep them specific: a bare "engineer"
+#             returns thousands of unrelated jobs.
+# ---------------------------------------------------------------------------
+
+[[field]]
+slug = "mechanical-general"
+name = "Mechanical engineer & EIT roles"
+titles = [
+  'mechanical engineer', '\bjunior (mechanical )?engineer', '\bjr\.? (mechanical )?engineer', 'graduate (mechanical )?engineer',
+  'engineers?[- ]in[- ]training', '\beit\b', '\bengineer i\b', 'associate engineer', 'assistant engineer',
+  'entry.level (mechanical )?engineer', 'new grad', 'ing[ée]nieure? (junior|m[ée]canique)', '^engineer$',
+]
+keywords = [
+  "mechanical engineer", "junior mechanical engineer", "engineer in training", "EIT", "graduate engineer",
+  "junior engineer", "entry level engineer",
+]
+
+[[field]]
+slug = "design-product"
+name = "Design, product & aerospace"
+titles = [
+  '(mechanical|product|machine|equipment|tool(ing)?|packaging|plastics?|aerospace|aircraft|automotive) design',
+  'design engineer', 'cad (designer|engineer)', 'product (development|engineer)', 'r ?& ?d engineer',
+  'research (and|&) development engineer', 'mechatronic', 'robotic', 'aerospace engineer', 'aircraft',
+  'automotive (engineer|design)', 'prototype',
+]
+keywords = [
+  "mechanical designer", "design engineer", "product development engineer", "product engineer", "aerospace engineer",
+  "robotics engineer", "mechatronics engineer", "R&D engineer",
+]
+
+[[field]]
+slug = "manufacturing-process"
+name = "Manufacturing & process"
+titles = [
+  'manufacturing engineer', 'process engineer', 'industrial engineer', 'production engineer',
+  'continuous improvement engineer', 'process improvement', 'operations engineer', 'quality engineer',
+  'packaging engineer', 'tooling engineer', '\bnpi\b', 'new product introduction', 'automation engineer',
+  'industrialization', 'advanced manufacturing',
+]
+keywords = [
+  "manufacturing engineer", "process engineer", "industrial engineer", "production engineer", "quality engineer",
+  "continuous improvement engineer", "automation engineer", "tooling engineer",
+]
+
+[[field]]
+slug = "reliability-maintenance"
+name = "Reliability, maintenance & integrity"
+titles = [
+  'reliability', 'maintenance engineer', 'maintenance (and|&) reliability', 'rotating equipment', 'static equipment',
+  'asset (integrity|management)', 'mechanical integrity', 'integrity engineer', 'inspection engineer',
+  'condition monitoring', 'turnaround engineer', 'equipment engineer', 'machinery', 'vibration', 'plant engineer',
+]
+keywords = [
+  "reliability engineer", "maintenance engineer", "rotating equipment engineer", "mechanical integrity engineer",
+  "inspection engineer", "equipment engineer", "plant engineer",
+]
+
+[[field]]
+slug = "piping-pressure-energy"
+name = "Piping, pressure equipment & energy"
+titles = [
+  'piping', 'pipeline (engineer|integrity|design)', 'pressure (vessel|equipment)', 'boiler', 'heat exchanger',
+  'thermal', 'turbine', 'fluid', 'energy engineer', 'facilities engineer', 'oil (and|&) gas', 'upstream',
+  'downstream', 'refinery', 'wind (turbine|energy)', 'solar', 'power (plant|generation)', 'cryogenic',
+  'combustion', 'hydrogen', '\blng\b', 'subsea',
+]
+keywords = [
+  "piping engineer", "pipeline engineer", "pressure equipment engineer", "thermal engineer", "energy engineer",
+  "facilities engineer",
+]
+
+[[field]]
+slug = "hvac-building"
+name = "HVAC & building mechanical"
+titles = [
+  'hvac', 'building (services|systems|mechanical|engineer)', 'mechanical (design|consult)', 'plumbing',
+  'fire protection', 'sprinkler', 'energy model', 'refrigeration engineer',
+]
+keywords = [
+  "HVAC engineer", "building services engineer", "mechanical design engineer", "plumbing engineer",
+  "fire protection engineer",
+]
+
+[[field]]
+slug = "project-field-test"
+name = "Project, field service & test"
+titles = [
+  'project engineer', 'field (service )?engineer', 'service engineer', 'test(ing)? engineer', 'validation engineer',
+  'commissioning', 'applications? engineer', 'sales engineer', 'technical sales', 'customer engineer',
+  'start.?up engineer', 'systems engineer',
+]
+keywords = [
+  "project engineer", "field engineer", "service engineer", "test engineer", "validation engineer",
+  "commissioning engineer", "application engineer", "sales engineer",
+]
