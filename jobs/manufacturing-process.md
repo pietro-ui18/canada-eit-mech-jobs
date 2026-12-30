@@ -1,8 +1,8 @@
 # Manufacturing & process jobs in Canada
 
-11 open postings, updated 2026-12-29. Grouped by province, newest first. [Back to all jobs](../README.md)
+12 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
 
-[Ontario (6)](#ontario) · [Quebec (4)](#quebec) · [Alberta (1)](#alberta)
+[Ontario (6)](#ontario) · [Quebec (4)](#quebec) · [Alberta (2)](#alberta)
 
 ## Ontario
 
@@ -28,4 +28,5 @@
 
 | Job | Employer | Location | Salary | Experience | Licence | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51014216) | City of Calgary | Calgary, AB | ~$100k/yr | – | Check posting | 2026-12-14 |
 | [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50997132) | City of Calgary | Calgary, AB | ~$100k/yr | – | Check posting | 2026-12-14 |

@@ -1,13 +1,14 @@
 # Reliability, maintenance & integrity jobs in Canada
 
-10 open postings, updated 2026-12-29. Grouped by province, newest first. [Back to all jobs](../README.md)
+11 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
 
-[British Columbia (3)](#british-columbia) · [Ontario (2)](#ontario) · [Quebec (2)](#quebec) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
+[British Columbia (4)](#british-columbia) · [Ontario (2)](#ontario) · [Quebec (2)](#quebec) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
 
 ## British Columbia
 
 | Job | Employer | Location | Salary | Experience | Licence | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/51012867) | Rotor Maxx Support | Parksville, BC | ~$52k/yr | 2+ yrs | Not stated | 2026-12-29 |
 | [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50941633) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-17 |
 | [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50935443) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-16 |
 | [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50894701) | Cascade Aerospace Inc. | Abbotsford, BC | ~$48k/yr | – | Not stated | 2026-12-10 |

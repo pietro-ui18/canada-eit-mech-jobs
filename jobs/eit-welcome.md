@@ -1,6 +1,6 @@
 # Jobs that say EITs are welcome
 
-1 open postings, updated 2026-12-29. Grouped by province, newest first. [Back to all jobs](../README.md)
+1 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
 
 [Alberta (1)](#alberta)
 

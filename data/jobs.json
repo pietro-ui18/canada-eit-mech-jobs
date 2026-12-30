@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "count": 52,
+ "updated": "2026-12-30",
+ "count": 55,
  "fields": {
   "mechanical-general": "Mechanical engineer & EIT roles",
   "design-product": "Design, product & aerospace",
@@ -11,6 +11,42 @@
   "project-field-test": "Project, field service & test"
  },
  "jobs": [
+  {
+   "id": "jobbank-51012867",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012867",
+   "title": "AME (aircraft maintenance engineer) (except avionics)",
+   "employer": "Rotor Maxx Support",
+   "city": "Parksville",
+   "province": "BC",
+   "salary_text": "$25.00 hourly",
+   "posted": "2026-12-29",
+   "work_location": "on-site",
+   "fields": [
+    "design-product",
+    "reliability-maintenance"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "salary_min": 25.0,
+   "salary_unit": "HOUR",
+   "hours": "40 hours per week",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-12",
+   "skills": [
+    "Hydraulics / pneumatics",
+    "Pumps / compressors / turbines",
+    "LabVIEW / DAQ",
+    "Metrology / CMM",
+    "Reliability methods",
+    "Technical writing & specifications",
+    "Driver's licence"
+   ],
+   "annual_salary_min": 52000,
+   "licence": "none",
+   "years_min": 2,
+   "description": "Education: Other trades certificate or diploma. Tasks: Adjust and repair systems according to specifications, technical drawings, manuals and established procedures. Inspect maintenance work done by aircraft mechanics. Inspect structural and mechanical systems of aircraft and ensure that these systems meet Transport Canada and company standards of performance and safety. Repair and overhaul to ensure adherence to standards and procedures. Troubleshoot aircraft hydraulic systems. Troubleshoot aircraft mechanical systems. Troubleshoot aircraft structural systems. Repair and overhaul aircraft structural, mechanical or hydraulic systems. Install or modify aircraft engines and mechanical, hydraulic, flight control, fuel and pneumatic systems. Maintain detailed repair, inspection and certification records and reports. Dismantle airframes, aircraft engines or other aircraft systems for repair, overhaul and cleaning, and reassemble. Inspect work of aircraft mechanics performing modification of aircraft and aircraft mechanical systems to ensure adherence to standards and procedures. Perform and document routine maintenance. Order and maintain inventory of parts and supplies. Interpret blueprints/specifications/standards and written technical instructions. Certificates, licences, memberships, and courses : AME «M» Licence - Aircraft. Computer and technology knowledge: Data acquisition system (DAS or DAQ). MS Office. Aircraft experience: Large turbine helicopters. Medium turbine helicopter. Type of industry experience: General aviation. Repair and overhaul facility. Mechanical maintenance and repair specialization: Aircraft maintenance - general. Security and safety: Criminal record check. Transportation/travel information: Valid driver's licence. Own transportation. Own vehicle. Work conditions and physical capabilities: Physically demanding. Attention to detail. Hand-eye co-ordination. Personal suitability: Dependability. Excellent oral communication. Excellent written communication. Reliability. Team player. Screening questions: Are you available to start on the date listed in the job posting?. Do you have experience working in this field?. Do you have the required certifications listed in the job posting?. Do you meet the language requirements listed in the job posting for the position (English or French)?. Experience: 2 years to less than 3 years. Employment terms options: Day. Health benefits: Dental plan. Disability benefits. Health care plan. Vision care benefits. Financial benefits: Group insurance benefits. Registered Retirement Savings Plan (RRSP). Other benefits: Deferred Profit Sharing Plan (DPSP). Free parking available. Other benefits. Wellness program."
+  },
   {
    "id": "jobbank-51004990",
    "source": "Job Bank",
@@ -26,7 +62,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 18.0,
    "salary_max": 25.0,
    "salary_unit": "HOUR",
@@ -54,7 +90,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 105000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -85,7 +121,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -115,7 +151,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 28.85,
    "salary_max": 40.86,
    "salary_unit": "HOUR",
@@ -143,7 +179,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 36.54,
    "salary_unit": "HOUR",
    "hours": "40 hours per week",
@@ -173,7 +209,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 65000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -204,7 +240,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 18.75,
    "salary_max": 40.0,
    "salary_unit": "HOUR",
@@ -235,7 +271,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 47.0,
    "salary_unit": "HOUR",
    "hours": "37.5 hours per week",
@@ -275,7 +311,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 25.0,
    "salary_max": 35.0,
    "salary_unit": "HOUR",
@@ -311,7 +347,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 70000.0,
    "salary_max": 95000.0,
    "salary_unit": "YEAR",
@@ -347,7 +383,7 @@
     "project-field-test"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 60000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -376,7 +412,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 70000.0,
    "salary_max": 80000.0,
    "salary_unit": "YEAR",
@@ -412,7 +448,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "employment_terms": "Permanent employment Full time",
    "skills": [
     "AutoCAD",
@@ -444,7 +480,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 75000.0,
    "salary_max": 85000.0,
    "salary_unit": "YEAR",
@@ -475,7 +511,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -504,7 +540,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 10000.0,
    "salary_unit": "MONTH",
    "employment_terms": "Full time",
@@ -531,7 +567,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -564,7 +600,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 85000.0,
    "salary_max": 105000.0,
    "salary_unit": "YEAR",
@@ -597,7 +633,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 29.0,
    "salary_unit": "HOUR",
    "hours": "40",
@@ -624,7 +660,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 65000.0,
    "salary_unit": "YEAR",
    "hours": "40",
@@ -652,7 +688,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -684,7 +720,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -711,7 +747,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -724,6 +760,40 @@
    "licence": "none",
    "years_min": null,
    "description": "Participate in the production of new products by being an integral part of the multidisciplinary team, from product development to the release of projects to the production team;Apply good industrial engineering practices when implementing new products in production: OHS, quality, ergonomics, factory layout, production cell and workstation, material flow and layout warehouse;Monitor deadlines, plan, prioritize and coordinate process and product teams to deliver the production of new products on time and efficiently; Plan, organize, direct and control various continuous improvement projects with the aim of improving the productivity, efficiency and profitability of the factory according to LEAN principles;Prepare, coordinate and lead Lean events (kaizen, 5s, etc.). Identify the root causes of problems by involving the necessary resources and propose solutions;Write action plans, implement the solutions chosen and monitor their effectiveness;Develop training materials for operational teams in order to increase their autonomy with regard to tools and concepts in LEAN continuous improvement;Validate and correct the B.O.M. production according to production and process requirements;Participate in process changes resulting from product improvement and customer requests;Participate in the development of tools, ensure their conformity and carry out calibrations according to maintenance plans;Perform all other tasks related to your workstationCreate the B.O.M. production specific to the product configuration and in line with the process plan."
+  },
+  {
+   "id": "jobbank-51014216",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51014216",
+   "title": "manufacturing engineer",
+   "employer": "City of Calgary",
+   "city": "Calgary",
+   "province": "AB",
+   "salary_text": "$100,368.00 to $125,460.00 annually",
+   "posted": "2026-12-14",
+   "work_location": "on-site",
+   "fields": [
+    "manufacturing-process"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "salary_min": 100368.0,
+   "salary_max": 125460.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-29",
+   "skills": [
+    "Hydraulics / pneumatics",
+    "Project management",
+    "Cost estimating",
+    "Technical writing & specifications",
+    "Vendor / contractor management",
+    "Professional designation (EIT / P.Eng)"
+   ],
+   "annual_salary_min": 100368,
+   "licence": "mixed",
+   "years_min": null,
+   "description": "At The City of Calgary, employees thrive, courageous ideas come to life, and public service opens possibilities. If you are motivated by public service, enjoy collaborating with others, share our values and have a desire to learn and grow, join our organization. We support work-life balance, promote physical and psychological safety, and offer competitive wages, pensions, and benefits.We are the organization that serves the third most diverse city in Canada and one of the most livable cities in the world; a workplace committed to Truth and Reconciliation and fostering employee belonging. We welcome applications from qualified individuals of all backgrounds. Accommodation is available during the recruitment process, upon request. As a Project Engineer, you will provide technical expertise in functional planning and execution of conceptual designs for wastewater collection/conveyance infrastructure upgrades within the Wastewater Project Development team. Working closely with Planning Engineers, you will initiate wastewater collection/conveyance infrastructure upgrades to accommodate population growth and projected hydraulic loadings, while meeting future regulations and standards. You will also carry out long and short-term strategic planning in the Water Utility to achieve regulatory compliance and sustainability of the wastewater collection/conveyance infrastructure of the City of Calgary. Primary duties include:Plan, design, manage and deliver projects (in house and through hiring consultants) from planning through conceptual design. Includes management of project scope, budget, deliverables, and schedule (internal and consultant executed projects). Conduct field investigations, modeling analysis, options analysis (including constructability), life cycle cost analysis, risk assessments, project cost estimates, and engagement with interested parties (including land-related). Preparation of business cases, project scopes, and consultant bid solicitation documents.Technical review of consultant proposals, reports and drawings.Perform calculations and data analysis, review drawings, prepare reports, and make conclusions within the scope of assignments provided by other team members, senior technical advisors, and leadership. Prepare project handover documents from Utilities Project Development to Utilities Delivery.Build and foster networks and relationships with internal and external technical experts and operations staff, to influence positive outcomes.Monitor emerging wastewater industry standards and develop strategies that ensure the City's infrastructure will reliably comply with future regulations and performance standards. Qualifications A degree in Civil Engineering or equivalent discipline with a P. Eng. designation and a current licensure as a Professional Engineer with the Association of Professional Engineers and Geoscientists of Alberta (APEGA) complete with practicing status OR licensure and practicing status by the first day of work. Click here for more details.Relevant experience as a Professional Engineer or Engineer-in-Training in planning and designing municipal wastewater collection and conveyance infrastructure is required.Success in this role requires: Analytical thinking, decision-making, problem-solving abilities, risk assessment, self-learning, technical writing, organization, and time management skills. Ability to carry out professional and succinct communication with other City employees, Alberta Environment and Protected Areas, consultants, and vendors on technical, operational, and business issues. Experience in project management, financial management, managing consultants and administering contracts would be considered an asset.Knowledge and experience with trenchless installation methods would be considered an asset.A master's degree in a related field would be considered an asset.Knowledge of risk analysis and experience using hydraulic modeling tools would be considered assets. Demonstrated kno"
   },
   {
    "id": "jobbank-50997132",
@@ -774,7 +844,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 57100.0,
    "salary_max": 129000.0,
    "salary_unit": "YEAR",
@@ -807,7 +877,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 85000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -840,7 +910,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 53.85,
    "salary_max": 62.5,
    "salary_unit": "HOUR",
@@ -872,7 +942,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 75000.0,
    "salary_max": 100000.0,
    "salary_unit": "YEAR",
@@ -899,7 +969,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 81613.0,
    "salary_max": 117050.0,
    "salary_unit": "YEAR",
@@ -926,7 +996,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 85000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -1013,7 +1083,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 60000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1047,7 +1117,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -1080,7 +1150,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 75489.0,
    "salary_max": 102133.0,
    "salary_unit": "YEAR",
@@ -1108,7 +1178,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 24.48,
    "salary_max": 52.88,
    "salary_unit": "HOUR",
@@ -1140,7 +1210,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1167,7 +1237,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 102000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -1197,7 +1267,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 95000.0,
    "salary_max": 115000.0,
    "salary_unit": "YEAR",
@@ -1224,7 +1294,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 150000.0,
    "salary_max": 170000.0,
    "salary_unit": "YEAR",
@@ -1237,6 +1307,49 @@
    "licence": "none",
    "years_min": null,
    "description": "<p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Reports to:</strong> Engineering Manager<br /><strong>Job Type: </strong>Full-Time, Permanent, 40HRs/WK<br /><strong>Location:</strong> Work from home in Ontario<br /><strong>Date Posted: </strong>October 27, 2026<br /><strong>Salary Range: </strong>$150,000.00 to $170,000.00<br /><br /><strong>Incentive Opportunity: </strong><span style=\"line-height: 116%;\">In addition to base compensation, this role is eligible to participate in Cementation's discretionary corporate bonus program</span><br /></span></p><p style=\"text-align: justify; line-height: normal;\"><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>About Cementation Canada:<br /></strong></span></p><p style=\"text-align: justify; line-height: normal;\"><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\">You feel passionate about what you do. You made the right decision choosing your career path. The question is, are you in the right place? Is your full potential being realized, are you continuing to develop expertise in your chosen field, and does your passion remain strong? At Cementation we respect experience; we get excited about potential.</span></p><p style=\"text-align: justify; line-height: normal;\"><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\">Cementation is an underground mine contracting and engineering company. We build mines. Structured to deliver design-build solutions for technically challenging projects, our people build world class shaft sinking and mine development projects. Our work requires a team approach where respect is expected and innovation is encouraged as long as safety is not compromised.</span></p><p style=\"text-align: justify; line-height: normal;\"><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\">Being an employer of choice in the mining industry has always been a mainstay of our mission statement, and Cementation is proud to have been selected as one of Canada's Top 100 Employers for seven years. Open the door to new opportunities and grow with us.</span></p><p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong><u><br />GENERAL PURPOSE OF THIS JOB </u></strong></span></p><p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\">We are seeking a Specialist Mechanical Engineer to deliver expert technical leadership on complex underground mining and heavy industrial projects. Working closely with the Engineering Mechanical Engineering Lead and project teams, you will develop mechanical concepts, lead peer and technical reviews, mentor engineers and designers, and provide advanced problem-solving support. We need an experienced engineer who can contribute from day one.</span></p><p style=\"text-align: justify;\"><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong><u>ESSENTIAL DUTIES AND RESPONSIBILITIES</u></strong></span></p><ul><li><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Technical leadership:</strong> Develop mechanical concepts, trade-off studies and special assignments for complex work packages.</span></li><li><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Design and review:</strong> Perform and review calculations, equipment selection and system layouts; conduct peer and technical reviews; review and stamp work of EITs and intermediate engineers.</span></li><li><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Proposals:</strong> Lead engineering estimates for proposals, attend proposal-stage site visits and bid meetings.</span></li><li><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt;"
+  },
+  {
+   "id": "jobbank-50877972",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50877972",
+   "title": "mechanical design engineer",
+   "employer": "Nett Technologies Inc.",
+   "city": "Mississauga",
+   "province": "ON",
+   "salary_text": "$102,000.00 annually",
+   "posted": "2026-12-07",
+   "work_location": "on-site",
+   "fields": [
+    "design-product",
+    "hvac-building"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "salary_min": 102000.0,
+   "salary_unit": "YEAR",
+   "hours": "40 hours per week",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-11",
+   "skills": [
+    "SolidWorks",
+    "AutoCAD",
+    "FEA",
+    "HVAC design",
+    "Machine design",
+    "Hydraulics / pneumatics",
+    "Excel",
+    "Machining / fabrication",
+    "Metrology / CMM",
+    "Reliability methods",
+    "Project management",
+    "Cost estimating",
+    "Technical writing & specifications",
+    "Vendor / contractor management"
+   ],
+   "annual_salary_min": 102000,
+   "licence": "none",
+   "years_min": 2,
+   "description": "Education: Bachelor's degree. Work setting: Urban area. Manufacturing or processing industry. Repair and overhaul organization. Engineering firm. Tasks: Conduct research into the feasibility, design, operation and performance of mechanisms, components and systems. Design power plants, machines and equipment. Analyze dynamics and vibrations of mechanical systems and structures. Supervise and inspect the installation of mechanical systems. Develop maintenance standards, schedules and programs. Investigate mechanical failures or unexpected maintenance problems. Plan and manage projects, and prepare material, cost and timing estimates, reports and design specifications for machinery and systems. Supervise technicians, technologists and other engineers and review and approve designs, calculations and cost estimates. Develop risk management plans. Leading/instructing groups. Supervision: 5-10 people. Computer and technology knowledge: Cloud. SolidWorks software. AutoCAD. MS Windows. Project management software. Business diagram software. Mapping and data visualization software. Data analysis software. Database software. Image editing software. Computer-aided design (CAD). Realize modelling and simulation exercises on computerized units. MS Office. MS Excel. Area of work experience: Finite element analysis (FEA). Installation, maintenance and inspection of equipment or facilities. Operations or production. Purchasing, procurement and contracts. Quality assurance or control. Research and development. Evaluate work environments, programs and procedures to control, eliminate, and prevent disease or injury. Project management. Fabrication. Project coordination. Reliability engineering. Design. Project planning. Type of industry experience: Automobile and Trucking industry. Energy. Area of specialization: Hydraulics and fluids. System integration. Transportation equipment. Mining and mining engineering. Heating, ventilation and air conditioning (HVAC) system. Sustainability. Industrial design. Work conditions and physical capabilities: Fast-paced environment. Work under pressure. Tight deadlines. Attention to detail. Ability to distinguish between colours. Sound discrimination. Combination of sitting, standing, walking. Standing for extended periods. Large workload. Personal suitability: Accurate. Excellent oral communication. Excellent written communication. Organized. Reliability. Team player. Punctuality. Hardworking. Honesty. Ability to multitask. Experience: 2 years to less than 3 years. Employment terms options: Morning. Day. Green job: Involves duties and responsibilities that lead to positive environmental outcomes. Health benefits: Dental plan. Health care plan. Financial benefits: Pension plan. Support for persons with disabilities: Offers mentorship, coaching and/or networking opportunities for persons with disabilities . Applies accessible and inclusive recruitment policies that accommodate persons with disabilities . Support for newcomers and refugees: Provides diversity and cross-cultural trainings to create a welcoming work environment for newcomers and/or refugees . Does not require Canadian work experience. Support for youths: Offers mentorship, coaching and/or networking opportunities for youth. Support for Veterans: Supports Veterans in translating their military skills and experience into the language of the civilian job market . Support for Indigenous people: Provides cultural competency training and/or awareness training to all employees to create a welcoming work environment for Indigenous workers . Support for mature workers: Applies hiring policies that discourage age discrimination . Supports for visible minorities: Applies hiring policies that discourage discrimination against members of visible minorities (for example: anonymizing the hiring process, etc.)."
   },
   {
    "id": "jobbank-50876105",
@@ -1253,7 +1366,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 20.0,
    "salary_max": 32.0,
    "salary_unit": "HOUR",
@@ -1284,7 +1397,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 33.76,
    "salary_max": 100.0,
    "salary_unit": "HOUR",
@@ -1315,7 +1428,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 190000.0,
    "salary_unit": "YEAR",
    "employment_terms": "Full time",
@@ -1346,7 +1459,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 165000.0,
    "salary_max": 195000.0,
    "salary_unit": "YEAR",
@@ -1376,7 +1489,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 165000.0,
    "salary_unit": "YEAR",
    "employment_terms": "Full time",
@@ -1405,7 +1518,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 190000.0,
    "salary_max": 222500.0,
    "salary_unit": "YEAR",
@@ -1472,7 +1585,7 @@
    ],
    "system": "successfactors",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "skills": [
     "Excel",
     "Safety tickets (H2S / WHMIS / first aid)",
@@ -1499,7 +1612,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 57.77,
    "salary_max": 61.9,
    "salary_unit": "HOUR",
@@ -1530,7 +1643,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -1564,7 +1677,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 100000.0,
    "salary_max": 140000.0,
    "salary_unit": "YEAR",
@@ -1600,7 +1713,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",

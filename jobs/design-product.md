@@ -1,8 +1,8 @@
 # Design, product & aerospace jobs in Canada
 
-25 open postings, updated 2026-12-29. Grouped by province, newest first. [Back to all jobs](../README.md)
+27 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
 
-[Ontario (7)](#ontario) · [British Columbia (5)](#british-columbia) · [Nova Scotia (5)](#nova-scotia) · [Quebec (3)](#quebec) · [Alberta (2)](#alberta) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
+[Ontario (8)](#ontario) · [British Columbia (6)](#british-columbia) · [Nova Scotia (5)](#nova-scotia) · [Quebec (3)](#quebec) · [Alberta (2)](#alberta) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
 
 ## Ontario
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50983046) | STL Engineering | Kanata, ON | ~$92k/yr | 2+ yrs | Not stated | 2026-12-23 |
 | [Mechanical Designer/Engineer](https://veralto.wd1.myworkdayjobs.com/TrojanJobs/job/London-Ontario-Canada/Mechanical-Designer-Engineer_R10269562-1) | Trojan Technologies | London, ON | – | – | Not stated | 2026-12-11 |
+| [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50877972) | Nett Technologies Inc. | Mississauga, ON | ~$102k/yr | 2+ yrs | Not stated | 2026-12-07 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51011813) | Cinchy Inc. | Toronto, ON | ~$190k/yr | – | Not stated | 2026-12-03 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985243) | Cinchy Inc. | Toronto, ON | ~$165k/yr | – | Not stated | 2026-12-03 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985213) | Cinchy Inc. | Toronto, ON | ~$165k/yr | – | Not stated | 2026-12-03 |
@@ -20,6 +21,7 @@
 
 | Job | Employer | Location | Salary | Experience | Licence | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [AME (aircraft maintenance engineer) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/51012867) | Rotor Maxx Support | Parksville, BC | ~$52k/yr | 2+ yrs | Not stated | 2026-12-29 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51012142) | Burnout Brands | Abbotsford, BC | ~$70k/yr | – | Not stated | 2026-12-22 |
 | [mechanical design engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50978961) | Commercial Truck Equipment Co. | Delta, BC | ~$70k/yr | 1+ yrs | Check posting | 2026-12-22 |
 | [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50941633) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-17 |
