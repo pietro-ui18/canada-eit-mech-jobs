@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "count": 55,
+ "updated": "2026-12-31",
+ "count": 63,
  "fields": {
   "mechanical-general": "Mechanical engineer & EIT roles",
   "design-product": "Design, product & aerospace",
@@ -11,6 +11,140 @@
   "project-field-test": "Project, field service & test"
  },
  "jobs": [
+  {
+   "id": "jobbank-51016818",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016818",
+   "title": "engineer, manufacturing",
+   "employer": "Khrome Produit-Transport",
+   "city": "Drummondville",
+   "province": "QC",
+   "salary_text": "$65,000.00 to $75,000.00 annually",
+   "posted": "2026-12-31",
+   "work_location": "on-site",
+   "fields": [
+    "manufacturing-process"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 65000.0,
+   "salary_max": 75000.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Permanent employment",
+   "expires": "2027-01-30",
+   "skills": [
+    "Lean / Six Sigma"
+   ],
+   "annual_salary_min": 65000,
+   "licence": "none",
+   "years_min": null,
+   "description": "Participate in the production of new products by being an integral part of the multidisciplinary team, from product development to the release of projects to the production team;Apply good industrial engineering practices when implementing new products in production: OHS, quality, ergonomics, factory layout, production cell and workstation, material flow and layout warehouse;Monitor deadlines, plan, prioritize and coordinate process and product teams to deliver the production of new products on time and efficiently; Plan, organize, direct and control various continuous improvement projects with the aim of improving the productivity, efficiency and profitability of the factory according to LEAN principles;Prepare, coordinate and lead Lean events (kaizen, 5s, etc.). Identify the root causes of problems by involving the necessary resources and propose solutions;Write action plans, implement the solutions chosen and monitor their effectiveness;Develop training materials for operational teams in order to increase their autonomy with regard to tools and concepts in LEAN continuous improvement;Validate and correct the B.O.M. production according to production and process requirements;Participate in process changes resulting from product improvement and customer requests;Participate in the development of tools, ensure their conformity and carry out calibrations according to maintenance plans;Perform all other tasks related to your workstationCreate the B.O.M. production specific to the product configuration and in line with the process plan."
+  },
+  {
+   "id": "jobbank-51016727",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016727",
+   "title": "aircraft technical sales specialist",
+   "employer": "Execaire Aviation",
+   "city": "Toronto",
+   "province": "ON",
+   "salary_text": "$20.51 to $72.12 hourly",
+   "posted": "2026-12-31",
+   "work_location": "on-site",
+   "fields": [
+    "design-product",
+    "project-field-test"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 20.51,
+   "salary_max": 72.12,
+   "salary_unit": "HOUR",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-30",
+   "skills": [
+    "Lean / Six Sigma",
+    "Cost estimating",
+    "Vendor / contractor management",
+    "Customer / technical support"
+   ],
+   "annual_salary_min": 39995,
+   "licence": "none",
+   "years_min": null,
+   "description": "As a premier private jet company with a legacy spanning over 70 years, Execaire Aviation leads the way in aviation solutions. Setting the standard in aviation excellence, we redefine the way you fly, ensuring unparallelled service and unforgettable experience. Our success is driven by a team of over 550 dedicated employees who all share the same vision. As a leading provider of aviation solutions and operators of private jets, we offer a complete range of services including aircraft management, aircraft maintenance, aircraft charter and sales, as well as FBO services. At Execaire Aviation, our foundation is built on unwavering core values. Safety is our compass, guiding every operation. Excellence is the standard we uphold in every task. Innovation is our driving force, propelling us into the future of aviation.Join us and be a part of a team that lives and breathes these values every day! Position OverviewResponsible for establishing new relationships with customers, nurturing existing ones, and identifying and capturing new opportunities in business aviation. The goal is to ensure long-term mutually beneficial partnerships between customers and Execaire Aviation's MRO's, and, in the process, achieve the yearly sales objectives. What You Will DoAchieve and exceed annual sales targets within assigned regions, primarily North America and EuropeDevelop new business opportunities and expand the customer base through prospecting, networking, industry events, and strategic relationship buildingManage and grow customer relationships to maximize customer satisfaction, retention, repeat business, and long-term account valueMaintain and manage the sales pipeline and customer activity within the CRM system, including prospects, opportunities, quotations, wins, and lossesAssess customer requirements and develop aircraft maintenance solutions that align with operational needs, aircraft profiles, and customer expectationsCoordinate the proposal development process, including defining maintenance scope of work (SOW), submitting quotation requests to the Estimating team, preparing customer proposals, and following up on quotations and proposals to secure businessCollaborate with internal departments, vendors, and industry partners to develop customer solutions, support sales opportunities, and identify aircraft maintenance, modification, and upgrade opportunitiesIdentify and pursue cross-selling opportunities across all company business linesMonitor market conditions, customer trends, and competitor activities, sharing insights that support business growth and competitive positioningRepresent the company at trade shows, conferences, customer meetings, and industry events to promote services and strengthen industry relationshipsContribute to sales strategy, process optimization, and continuous improvement initiatives, including CRM effectiveness, systems integration, Lean practices, and sales process enhancementsSupport onboarding and training of new Sales team membersWhat You Will BringAircraft technical school graduate or Business degree combined with work experience or Aerospace/Engineering degreeKnowledge of Business Jet maintenance schedules.Knowledge of aircraft upgrades &amp;amp; retrofits including Supplemental Type Certificates (STC's).Knowledge of inside and outside sales processesKnowledge of Canadian Aviation Regulations (CAR's) 571 and 5735+ years of aircraft maintenance sales (preferably)5+ years of sales/marketing/Aviation technical knowledgeSalesforce experience. Knowledge and experience of business jet heavy maintenance, aircraft modifications and avionicsExcellent communication, relationship-building, and negotiation skillsStrong customer focus with the ability to identify and respond to client needsProven business development and sales acumen with a results-driven mindsetStrategic thinker with strong problem-solving and decision-making abilitiesSelf-motivated, disciplined, and accountable for achieving objectivesHigh level"
+  },
+  {
+   "id": "jobbank-51015936",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015936",
+   "title": "mechanical design engineer",
+   "employer": "Nett Technologies Inc.",
+   "city": "Mississauga",
+   "province": "ON",
+   "salary_text": "$102,000.00 annually",
+   "posted": "2026-12-30",
+   "work_location": "on-site",
+   "fields": [
+    "design-product",
+    "hvac-building"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 102000.0,
+   "salary_unit": "YEAR",
+   "hours": "40 hours per week",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-20",
+   "skills": [
+    "SolidWorks",
+    "AutoCAD",
+    "FEA",
+    "HVAC design",
+    "Machine design",
+    "Hydraulics / pneumatics",
+    "Excel",
+    "Machining / fabrication",
+    "Metrology / CMM",
+    "Reliability methods",
+    "Project management",
+    "Cost estimating",
+    "Technical writing & specifications",
+    "Vendor / contractor management"
+   ],
+   "annual_salary_min": 102000,
+   "licence": "none",
+   "years_min": 2,
+   "description": "Education: Bachelor's degree. Work setting: Urban area. Manufacturing or processing industry. Repair and overhaul organization. Engineering firm. Tasks: Conduct research into the feasibility, design, operation and performance of mechanisms, components and systems. Design power plants, machines and equipment. Analyze dynamics and vibrations of mechanical systems and structures. Supervise and inspect the installation of mechanical systems. Develop maintenance standards, schedules and programs. Investigate mechanical failures or unexpected maintenance problems. Plan and manage projects, and prepare material, cost and timing estimates, reports and design specifications for machinery and systems. Supervise technicians, technologists and other engineers and review and approve designs, calculations and cost estimates. Develop risk management plans. Leading/instructing groups. Supervision: 5-10 people. Computer and technology knowledge: Cloud. SolidWorks software. AutoCAD. MS Windows. Project management software. Business diagram software. Mapping and data visualization software. Data analysis software. Database software. Image editing software. Computer-aided design (CAD). Realize modelling and simulation exercises on computerized units. MS Office. MS Excel. Area of work experience: Finite element analysis (FEA). Installation, maintenance and inspection of equipment or facilities. Operations or production. Purchasing, procurement and contracts. Quality assurance or control. Research and development. Evaluate work environments, programs and procedures to control, eliminate, and prevent disease or injury. Project management. Fabrication. Project coordination. Reliability engineering. Design. Project planning. Type of industry experience: Automobile and Trucking industry. Energy. Area of specialization: Hydraulics and fluids. System integration. Transportation equipment. Mining and mining engineering. Heating, ventilation and air conditioning (HVAC) system. Sustainability. Industrial design. Work conditions and physical capabilities: Fast-paced environment. Work under pressure. Tight deadlines. Attention to detail. Ability to distinguish between colours. Sound discrimination. Combination of sitting, standing, walking. Standing for extended periods. Large workload. Personal suitability: Accurate. Excellent oral communication. Excellent written communication. Organized. Reliability. Team player. Punctuality. Hardworking. Honesty. Ability to multitask. Experience: 2 years to less than 3 years. Employment terms options: Morning. Day. Green job: Involves duties and responsibilities that lead to positive environmental outcomes. Health benefits: Dental plan. Health care plan. Financial benefits: Pension plan. Support for persons with disabilities: Offers mentorship, coaching and/or networking opportunities for persons with disabilities . Applies accessible and inclusive recruitment policies that accommodate persons with disabilities . Support for newcomers and refugees: Provides diversity and cross-cultural trainings to create a welcoming work environment for newcomers and/or refugees . Does not require Canadian work experience. Support for youths: Offers mentorship, coaching and/or networking opportunities for youth. Support for Veterans: Supports Veterans in translating their military skills and experience into the language of the civilian job market . Support for Indigenous people: Provides cultural competency training and/or awareness training to all employees to create a welcoming work environment for Indigenous workers . Support for mature workers: Applies hiring policies that discourage age discrimination . Supports for visible minorities: Applies hiring policies that discourage discrimination against members of visible minorities (for example: anonymizing the hiring process, etc.)."
+  },
+  {
+   "id": "jobbank-51015626",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015626",
+   "title": "mechanical design engineer",
+   "employer": "Athabasca Workforce Solutions Inc.",
+   "city": "Fort McMurray",
+   "province": "AB",
+   "salary_text": "$33.00 to $38.00 hourly (to be negotiated)",
+   "posted": "2026-12-30",
+   "work_location": "on-site",
+   "fields": [
+    "design-product",
+    "hvac-building"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 33.0,
+   "salary_max": 38.0,
+   "salary_unit": "HOUR",
+   "hours": "35 to 40 hours per week",
+   "employment_terms": "Permanent employment Full time",
+   "expires": "2027-01-20",
+   "skills": [],
+   "annual_salary_min": 64350,
+   "licence": "none",
+   "years_min": 1,
+   "description": "Education: College, CEGEP or other non-university certificate or diploma from a program of 1 year to 2 years. or equivalent experience. Screening questions: Are you available to start on the date listed in the job posting?. Do you have the required certifications listed in the job posting?. Employment terms options: Early morning. Experience: 7 months to less than 1 year. Employment terms options: Flexible hours. Morning. On call. Overtime required. Overtime available. Green job: Involves duties and responsibilities that lead to positive environmental outcomes. Health benefits: Dental plan. Health care plan. Vision care benefits. Financial benefits: Night shift premium. Registered Retirement Savings Plan (RRSP). Long term benefits: Tax-Free Savings Account (TFSA). Other benefits: Free parking available. Parking available."
+  },
   {
    "id": "jobbank-51012867",
    "source": "Job Bank",
@@ -27,7 +161,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 25.0,
    "salary_unit": "HOUR",
    "hours": "40 hours per week",
@@ -62,7 +196,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 18.0,
    "salary_max": 25.0,
    "salary_unit": "HOUR",
@@ -90,7 +224,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 105000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -121,7 +255,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -151,7 +285,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 28.85,
    "salary_max": 40.86,
    "salary_unit": "HOUR",
@@ -179,7 +313,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 36.54,
    "salary_unit": "HOUR",
    "hours": "40 hours per week",
@@ -209,7 +343,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 65000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -240,7 +374,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 18.75,
    "salary_max": 40.0,
    "salary_unit": "HOUR",
@@ -271,7 +405,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 47.0,
    "salary_unit": "HOUR",
    "hours": "37.5 hours per week",
@@ -311,7 +445,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 25.0,
    "salary_max": 35.0,
    "salary_unit": "HOUR",
@@ -347,7 +481,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 70000.0,
    "salary_max": 95000.0,
    "salary_unit": "YEAR",
@@ -383,7 +517,7 @@
     "project-field-test"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 60000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -412,7 +546,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 70000.0,
    "salary_max": 80000.0,
    "salary_unit": "YEAR",
@@ -448,7 +582,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "employment_terms": "Permanent employment Full time",
    "skills": [
     "AutoCAD",
@@ -480,7 +614,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 75000.0,
    "salary_max": 85000.0,
    "salary_unit": "YEAR",
@@ -511,7 +645,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -524,6 +658,32 @@
    "licence": "none",
    "years_min": null,
    "description": "Requisition ID: 2727 Why Choose IMP Aerospace &amp;amp; Defence:IMP Aerospace &amp;amp; Defence is not only one of the leading companies in the Aerospace field, but we are also one of the most engaging and equality advocating companies to work for. We believe that regardless of where you work at IMP Aerospace &amp;amp; Defence, you are a part of our ever-growing team. IMP is able to achieve success through this teamwork mindset. That is why at IMP, you are not defined by your role.Position Overview:Responsible to the IMP CP140 OWSS Deputy Program Manager for the provision of asset management tasks on CP140 Aurora Mechanical Systems, including the provision of technical information and analysis, monitoring performance and maintenance requirements and recommending improvements to optimize life-cycle costs. The Asset Management Specialist (AMS), will liaise with personnel throughout IMP, with the Weapon System Management (WSM) staff in Ottawa, and the CP140 operational units in Greenwood and Comox. The AMS will coordinate the provision of technical information and analysis, monitor performance and maintenance requirements and provide business case analysis to recommend improvements that will result in optimized life-cycle costs and/or reduced operational impact.What You Will Do:Respond to and/or monitor inquiries from the CP140 units, WSM staff and IMP personnel for assigned equipment, providing assistance where the direction is already promulgated (CFTOs) or redirection of the request to the appropriate department within IMP as required; Monitor the Information Exchange Site (IES) for requests for assistance (SRQ) and review and track the provision of a response to the originator ensuring that the response provided achieves the requirements of the originator, within the required timeline; Monitor High Priority Requirement (HPR) listings, advise IMP Materiel regarding factors that influence HPR requests and research possible methods to eliminate repeat HPR requests for the same item; Monitor parts holdings for all assigned consumables in light of demands and recommend to IMP LSA, Engineering and Material areas for study and adjustments to minimum/maximum levels; Monitor parts holdings for all assigned repairables in light of demands and recommend adjustments to minimum/ maximum levels as well as throughput rates for parts in R&amp;amp;O, adjustments to items being held in repairable reserve or for Priority Repair Requests (PRR) with a view to reducing the requirement for expensive repair programs; Liaise with both Materiel and LSA to monitor changes to consumption rates, mean time between failure (MTBF) rates ( bad actors ), increases in repair turn around times and obsolescence issues and provide recommendations to IMP ILS, Engineering and Materiel for technical investigations, alternate parts provisioning, lifetime buys and additional R&amp;amp;O sources; Assist with the collection of performance metric information related to Materiel Support (PAV Part Conformance and Materiel Satisfaction Rate) and Maintenance (Aircraft Discrepancy Rate). Maintain records and track all issues, tasks, activities and projects using the appropriate medium i.e. databases, electronic files and paper files as required to maintain oversight on assigned equipment and systems; Make periodic visits to the CP140 WSM organization in Ottawa and the CP140 units (14 Wing, Greenwood and 407 Sqn, Comox);What You Will Bring:Post-secondary education or formal training with significant aircraft maintenance mechanical system experience, preferably in a leadership role, with demonstrated ability in aircraft fleet maintenance management, project management, business management and/or logistics management; 5-10 years of aerospace technical experience with broad aircraft systems exposure, ideally with the P-3/CP-140. Strong knowledge of the operation and maintenance of assigned CP140 (or similar) equipment and systems. Working knowledge of the CF Supply System (or equ"
+  },
+  {
+   "id": "jobbank-51016638",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016638",
+   "title": "production engineer",
+   "employer": "Astra North Infoteck Inc.",
+   "city": "Mississauga",
+   "province": "ON",
+   "salary_text": "$10,000.00 monthly",
+   "posted": "2026-12-17",
+   "work_location": "on-site",
+   "fields": [
+    "manufacturing-process"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 10000.0,
+   "salary_unit": "MONTH",
+   "employment_terms": "Full time",
+   "expires": "2027-01-07",
+   "skills": [],
+   "annual_salary_min": 120000,
+   "licence": "none",
+   "years_min": null,
+   "description": "<b>Job Description</b><br><span id=\"spandesc\"><p class=\"x12ofw9d\"><b>Job Description: VMware Infrastructure Engineer</b><br/></p><p class=\"x12ofw9d\"><b>Job Summary:</b><br/></p><p class=\"x12ofw9d\">We are looking for an experienced VMware Infrastructure Engineer with strong hands-on experience in physical server setup, hardware configuration, and VMware ESXi deployment. The ideal candidate should have experience with server hardware, virtualization technologies, and infrastructure troubleshooting.<br/></p><p class=\"x12ofw9d\"><b>Key Responsibilities &amp; Required Skills</b><br/></p><p class=\"x12ofw9d\">? <b>Server Hardware Setup:</b> Hands-on experience installing, configuring, and troubleshooting physical servers.<br/></p><p class=\"x12ofw9d\">? <b>VMware ESXi:</b> Strong experience installing and configuring VMware ESXi on new physical server hardware (mandatory).<br/></p><p class=\"x12ofw9d\">? <b>Server Management:</b> Familiarity with server monitoring and management tools is an asset.<br/></p><p class=\"x12ofw9d\">? <b>Scripting &amp; Automation:</b> Working knowledge of PowerShell and VMware PowerCLI for infrastructure automation.<br/></p><p class=\"x12ofw9d\">? <b>ITSM Tools:</b> Experience using ITSM tools for incident, change, and task management.<br/></p><p class=\"x12ofw9d\">? <b>Networking:</b> Understanding of server cabling, network connectivity, and basic troubleshooting.<br/></p><p class=\"x12ofw9d\">? <b>VLAN &amp; Switch Configuration:</b> Basic understanding of VLANs and switch configurations to coordinate effectively with network teams and resolve connectivity issues.<br/></p><p class=\"x12ofw9d\"><b>Preferred Qualifications</b><br/></p><p class=\"x12ofw9d\">? Experience supporting infrastructure deployment for new retail store builds.<br/></p><p class=\"x12ofw9d\">? Strong troubleshooting, documentation, and cross-functional collaboration skills.<br/></p><p class=\"x12ofw9d\"><b>Key Priority:</b><br/></p><p class=\"x12ofw9d\">Hands-on experience with physical server hardware setup and VMware ESXi installation/configuration is essential.<br/></p><div><br/></div></span><br/><br><b>Requirements</b><br>Salesforce"
   },
   {
    "id": "jobbank-50985205",
@@ -567,7 +727,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -633,7 +793,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 29.0,
    "salary_unit": "HOUR",
    "hours": "40",
@@ -660,7 +820,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 65000.0,
    "salary_unit": "YEAR",
    "hours": "40",
@@ -688,7 +848,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -720,7 +880,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -747,7 +907,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -776,7 +936,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 100368.0,
    "salary_max": 125460.0,
    "salary_unit": "YEAR",
@@ -844,7 +1004,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 57100.0,
    "salary_max": 129000.0,
    "salary_unit": "YEAR",
@@ -877,7 +1037,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 85000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -910,7 +1070,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 53.85,
    "salary_max": 62.5,
    "salary_unit": "HOUR",
@@ -942,7 +1102,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 75000.0,
    "salary_max": 100000.0,
    "salary_unit": "YEAR",
@@ -969,7 +1129,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 81613.0,
    "salary_max": 117050.0,
    "salary_unit": "YEAR",
@@ -996,7 +1156,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 85000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -1023,7 +1183,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "salary_min": 30.0,
    "salary_unit": "HOUR",
    "employment_terms": "Part time",
@@ -1050,7 +1210,7 @@
    ],
    "system": "workday",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "employment_terms": "Full time",
    "skills": [
     "SolidWorks",
@@ -1083,7 +1243,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 60000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1117,7 +1277,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -1150,7 +1310,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 75489.0,
    "salary_max": 102133.0,
    "salary_unit": "YEAR",
@@ -1178,7 +1338,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 24.48,
    "salary_max": 52.88,
    "salary_unit": "HOUR",
@@ -1210,7 +1370,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1237,7 +1397,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 102000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -1267,7 +1427,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 95000.0,
    "salary_max": 115000.0,
    "salary_unit": "YEAR",
@@ -1294,7 +1454,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 150000.0,
    "salary_max": 170000.0,
    "salary_unit": "YEAR",
@@ -1324,7 +1484,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 102000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -1366,7 +1526,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 20.0,
    "salary_max": 32.0,
    "salary_unit": "HOUR",
@@ -1397,7 +1557,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 33.76,
    "salary_max": 100.0,
    "salary_unit": "HOUR",
@@ -1414,6 +1574,97 @@
    "description": "Requisition ID: 2461 Why Choose IMP Aerospace &amp;amp; Defence:IMP Aerospace &amp;amp; Defence is not only one of the leading companies in the Aerospace field, but we are also one of the most engaging and equality advocating companies to work for. We believe that regardless of where you work at IMP Aerospace &amp;amp; Defence, you are a part of our ever-growing team. IMP is able to achieve success through this teamwork mindset. That is why at IMP, you are not defined by your role.Position Overview:Responsible to the CH149 Fleet Support Supervisor for engineering activities supporting transition to a post-Mid-Life Upgrade CH149 Cormorant fleet as well as evaluating and implementing technical initiatives in support of the Cormorant fleet within the CH149 Engineering Acceptable Technical Organization (ATO).What You Will Do:Support development and review of inspection packages for aircraft parts and components using guidance material from aircraft Original Equipment Manufacturers (OEMs).Support and conduct comparison, technical review and evaluation of aircraft maintenance programs and aircraft technical documentation. Identify options and conduct options analysis to address issues raised by forums including: Configuration differences between different aircraft fleets; andTechnical or product improvement initiatives.Implement and monitor corrective action on Service Difficulty Reporting, Special Inspections, Service Bulletins and Airworthiness Directives.Monitor Flight Safety Occurrences and track through ATO processes.Support the CH149 Aircraft Flight Manual Working Group if/where required.Support CH149 Fleet Transition Working Groups if/where required. Provide analysis and business cases in support of modifications and ATO initiatives.Coordinate the delivery of technical advice to Main Operating Bases (MOB) on modifications.Track design changes on CH149 aircraft from Original Equipment Manufacturer (OEM) Product Improvement Leaflets, Change Collectors, and Service Bulletins through to fleet compliance tracking and closure. Conduct effective communications and act as liaison on technical matters with representatives from MOBs, DND aircraft and component OEMs, other Design Support Network elements, and Design Authorities.Deployment of initiatives for general process improvements and increase efficiencies for the maintenance program (e.g. standard repairs, work flow improvements, standard process improvements). Conduct preparation and review of repair design and analysis and other modifications where required.Prepare engineering reports, technical memoranda and technical directions.Provide support to the configuration management and data management activities of the department. Perform airworthiness functions as a recognized Design Engineer or Design Technologist when authorized.In extraordinary circumstances and when required by operational necessity, provide weekend and after-hours support to Search and Rescue Operations.Other tasks as assigned.What You Will Bring:B.Eng. or B.Sc. (Eng.), or CET (Diploma in Engineering Technology), or an equivalent combination of education and experience.Willingness and enthusiasm to learn.Eligibility for registration as a Professional Engineer, or CET, is desirable.Knowledge of airworthiness regulations and standards, and military aircraft modification processes is an asset.Experience in an aircraft engineering environment is an asset.Possess clear and effective written and oral communication skills.Good project management skills.Sound interpersonal skills and an ability to work effectively with people at all levels, both within the organization and those in outside agencies.Must possess good self-discipline with an ability to work independently when required.Must possess an ability to logically assimilate information and identify related causal factors, as well as to effectively prioritize multiple tasks.Must be eligible to meet requirements for Canadian Controlled Goods Program (CGP), and Secr"
   },
   {
+   "id": "jobbank-51016675",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016675",
+   "title": "product engineer",
+   "employer": "Cinchy Inc.",
+   "city": "Toronto",
+   "province": "ON",
+   "salary_text": "$165,000.00 to $195,000.00 annually",
+   "posted": "2026-12-03",
+   "work_location": "on-site",
+   "fields": [
+    "design-product"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 165000.0,
+   "salary_max": 195000.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Full time",
+   "expires": "2027-01-07",
+   "skills": [
+    "Prototyping / 3D printing",
+    "Reliability methods"
+   ],
+   "annual_salary_min": 165000,
+   "licence": "none",
+   "years_min": null,
+   "description": "<span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. You'd be joining to help us get there, not stepping into a finished machine.<br/></p><h3>The role<br/></h3><p>This is a hands-on role focused on building capabilities. Most of your time goes into designing and shipping PeriMind features. You'll bring a product mindset to that work: understanding the problem, shaping the right abstractions, deciding how the product should behave, and recognizing good design, not just implementing a spec.<br/></p><p>You'll get problem statements, not detailed specs. Each cycle the team takes on a set of goals from the Head of Product, and you'll be trusted to fill in what's missing: explore approaches, make the call on edge cases, and come back with a recommendation. When you have an idea, you can turn it into a working prototype and use it to move the team's decision forward.<br/></p><p>Our team is small and moves with priorities rather than assigning fixed areas. You'll work across:<br/></p><ul><li><b>PeriMind Observe and Govern:</b> telemetry, analytics, traffic interception and runtime policy.<br/></li><li><b>Our internal AI factory:</b> AI-assisted tooling and SDLC automation that speeds up our own delivery.<br/></li></ul><p>We're also moving toward a software factory model, where agentic build loops, strong tests and CI/CD let us ship features in hours. You'll build within it and help make it better.<br/></p><p>You'll join the CTO, the Head of Product, our Head of AI, an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You'll work with our services team when it helps you understand a problem, but this isn't a customer-facing role.<br/></p><p><b>The kind of problem you'll own:</b> customers need a reliable picture of what AI is doing across their environment. The signals arrive from gateways, endpoint agents and platform integrations, in different shapes and volumes. You'd work out what customers actually need to see, prototype a few options, design the telemetry pipeline and analytics behind the right one so they scale across tenants, and lead the build.<br/></p><h3>What you'll do<br/></h3><ul><li>Design, build and ship Observe and Govern capabilities: streaming telemetry, analytics, interception and runtime policy enforcement.<br/></li><li>Take ambiguous problem statements and shape them into the right solution: ask questions, explore options, and make product calls on edge cases.<br/></li><li>Prototype ideas quickly with AI tools and use them to drive team decisions.<br/></li><li>Design for customer success and for the non-functional needs others miss: scale, multi-tenancy, reliability, and future change.<br/></li><li>Look past the default answer an AI tool gives you, and ask whether it's really the best experience for the user.<br/></li><li>Help evolve the software factory, and stay accountable for everything you ship.<br/></li><li>Raise the bar for the team through code reviews, design discussions and mentoring.<br/></li></ul><h3>What you bring<br/></h3><ul><li>Typically 5?8 years building software at a commercial product company (SaaS, platform or security"
+  },
+  {
+   "id": "jobbank-51016648",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016648",
+   "title": "product engineer",
+   "employer": "Cinchy Inc.",
+   "city": "Toronto",
+   "province": "ON",
+   "salary_text": "$165,000.00 annually",
+   "posted": "2026-12-03",
+   "work_location": "on-site",
+   "fields": [
+    "design-product"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 165000.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Full time",
+   "expires": "2027-01-07",
+   "skills": [
+    "Prototyping / 3D printing",
+    "Reliability methods"
+   ],
+   "annual_salary_min": 165000,
+   "licence": "none",
+   "years_min": null,
+   "description": "<b>Job Description</b><br><span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. You'd be joining to help us get there, not stepping into a finished machine.<br/></p><h3>The role<br/></h3><p>This is a hands-on role focused on building capabilities. Most of your time goes into designing and shipping PeriMind features. You'll bring a product mindset to that work: understanding the problem, shaping the right abstractions, deciding how the product should behave, and recognizing good design, not just implementing a spec.<br/></p><p>You'll get problem statements, not detailed specs. Each cycle the team takes on a set of goals from the Head of Product, and you'll be trusted to fill in what's missing: explore approaches, make the call on edge cases, and come back with a recommendation. When you have an idea, you can turn it into a working prototype and use it to move the team's decision forward.<br/></p><p>Our team is small and moves with priorities rather than assigning fixed areas. You'll work across:<br/></p><ul><li><b>PeriMind Observe and Govern:</b> telemetry, analytics, traffic interception and runtime policy.<br/></li><li><b>Our internal AI factory:</b> AI-assisted tooling and SDLC automation that speeds up our own delivery.<br/></li></ul><p>We're also moving toward a software factory model, where agentic build loops, strong tests and CI/CD let us ship features in hours. You'll build within it and help make it better.<br/></p><p>You'll join the CTO, the Head of Product, our Head of AI, an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You'll work with our services team when it helps you understand a problem, but this isn't a customer-facing role.<br/></p><p><b>The kind of problem you'll own:</b> customers need a reliable picture of what AI is doing across their environment. The signals arrive from gateways, endpoint agents and platform integrations, in different shapes and volumes. You'd work out what customers actually need to see, prototype a few options, design the telemetry pipeline and analytics behind the right one so they scale across tenants, and lead the build.<br/></p><h3>What you'll do<br/></h3><ul><li>Design, build and ship Observe and Govern capabilities: streaming telemetry, analytics, interception and runtime policy enforcement.<br/></li><li>Take ambiguous problem statements and shape them into the right solution: ask questions, explore options, and make product calls on edge cases.<br/></li><li>Prototype ideas quickly with AI tools and use them to drive team decisions.<br/></li><li>Design for customer success and for the non-functional needs others miss: scale, multi-tenancy, reliability, and future change.<br/></li><li>Look past the default answer an AI tool gives you, and ask whether it's really the best experience for the user.<br/></li><li>Help evolve the software factory, and stay accountable for everything you ship.<br/></li><li>Raise the bar for the team through code reviews, design discussions and mentoring.<br/></li></ul><h3>What you bring<br/></h3><ul><li>Typically 5?8 years building software at a commercial product company ("
+  },
+  {
+   "id": "jobbank-51016603",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016603",
+   "title": "product engineer",
+   "employer": "Cinchy Inc.",
+   "city": "Toronto",
+   "province": "ON",
+   "salary_text": "$190,000.00 to $222,500.00 annually",
+   "posted": "2026-12-03",
+   "work_location": "on-site",
+   "fields": [
+    "design-product"
+   ],
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "salary_min": 190000.0,
+   "salary_max": 222500.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Full time",
+   "expires": "2027-01-07",
+   "skills": [
+    "Machine design",
+    "Prototyping / 3D printing",
+    "Testing / test plans",
+    "Reliability methods"
+   ],
+   "annual_salary_min": 190000,
+   "licence": "none",
+   "years_min": null,
+   "description": "<span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. We're looking for someone who has already been where we're trying to go, to help us get there.<br/></p><h3>The role<br/></h3><p>As Principal AI Product Engineer, you're the senior technical authority on PeriMind. Your most important job is setting the product's architecture: deciding how Observe and Govern fit together as one coherent, scalable platform, which foundational choices need to change, and what we should build, consolidate, replace or buy.<br/></p><p>You've built and scaled enterprise software products before, and you know what it takes for a platform to hold up past launch: scale, multi-tenancy, security, and years of change. We need that judgment as we move fast.<br/></p><p>You'll do this inside an AI-native team. We're moving toward a software factory model, where agentic build loops, strong test suites and CI/CD let us ship features in hours. You'll help shape it so the architecture and the factory reinforce each other, and so AI-produced code stays supportable and maintainable. We treat agentic engineering as a discipline, not vibe-coding.<br/></p><p>PeriMind's two core capabilities:<br/></p><ul><li><b>Observe:</b> streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>You'll work closely with the CTO, the Head of Product and our Head of AI, alongside an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You stay hands-on, and you'll help the team grow through teaching and example. This is a complete individual-contributor career destination, not a stepping stone to management.<br/></p><p><b>The kind of question you'll own:</b> PeriMind observes and controls AI through several mechanisms: streaming connectors, an LLM gateway intercept layer, and an endpoint agent. As the platform grows, should they converge, be rebuilt, or be complemented by an acquisition? You'd evaluate the options, lay out the trade-offs and risks, recommend a direction, and lead the foundational engineering to deliver it.<br/></p><h3>What you'll do<br/></h3><ul><li>Set and own PeriMind's product architecture across Observe and Govern.<br/></li><li>Assess whether the foundational design and technology direction fit present and future needs, and lead build-versus-buy and consolidation decisions with the CTO and Head of Product.<br/></li><li>Shape the abstractions the product is built on, working from intent where requirements are still ambiguous.<br/></li><li>Make sure the platform anticipates scale, multi-tenancy, reliability, security and future change.<br/></li><li>Set direction for telemetry and analytics at scale, and for the interception and detection behind shadow AI discovery.<br/></li><li>Help design the architecture, testing and CI/CD foundations that let AI-produced code ship fast and stay maintainable.<br/></li><li>Prototype, design and build foundational components, and take on the hardest problems directly.<br/></li><li>"
+  },
+  {
    "id": "jobbank-51011813",
    "source": "Job Bank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51011813",
@@ -1428,7 +1679,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 190000.0,
    "salary_unit": "YEAR",
    "employment_terms": "Full time",
@@ -1585,7 +1836,7 @@
    ],
    "system": "successfactors",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skills": [
     "Excel",
     "Safety tickets (H2S / WHMIS / first aid)",
@@ -1643,7 +1894,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -1677,7 +1928,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 100000.0,
    "salary_max": 140000.0,
    "salary_unit": "YEAR",
@@ -1713,7 +1964,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",

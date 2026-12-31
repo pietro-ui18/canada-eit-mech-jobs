@@ -1,6 +1,6 @@
 # Reliability, maintenance & integrity jobs in Canada
 
-11 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
+11 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
 
 [British Columbia (4)](#british-columbia) · [Ontario (2)](#ontario) · [Quebec (2)](#quebec) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
 

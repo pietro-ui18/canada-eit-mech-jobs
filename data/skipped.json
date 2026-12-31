@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-30",
- "count": 83,
+ "updated": "2026-12-31",
+ "count": 91,
  "jobs": [
+  {
+   "id": "jobbank-51016142",
+   "title": "engineer, manufacturing",
+   "employer": "ExcelSense Technologies",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016142",
+   "source": "Job Bank",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51015829",
+   "title": "technical sales executive",
+   "employer": "Air Solutions Canada Ltd.",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015829",
+   "source": "Job Bank",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "does not mention mechanical",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51015337",
+   "title": "industrial engineer",
+   "employer": "Saltworks Technologies",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015337",
+   "source": "Job Bank",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "does not mention mechanical",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51015024",
+   "title": "technical sales representative",
+   "employer": "Lac-Mac Limited",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015024",
+   "source": "Job Bank",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "3+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51014905",
+   "title": "manufacturing engineer",
+   "employer": "Tundra Technical Solutions Inc.",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51014905",
+   "source": "Job Bank",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "5+ years of experience",
+   "description": ""
+  },
   {
    "id": "jobbank-51012868",
    "title": "AME (aircraft maintenance engineer), rotorcraft",
@@ -10,7 +70,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -22,7 +82,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -34,7 +94,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -46,7 +106,7 @@
    "source": "Job Bank",
    "posted": "2026-12-28",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -58,7 +118,7 @@
    "source": "Job Bank",
    "posted": "2026-12-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -70,7 +130,7 @@
    "source": "Job Bank",
    "posted": "2026-12-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -82,7 +142,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -94,7 +154,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -106,7 +166,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -118,7 +178,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -130,7 +190,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -142,7 +202,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -154,7 +214,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "4+ years of experience",
    "description": ""
   },
@@ -178,7 +238,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -190,7 +250,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -202,7 +262,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -226,7 +286,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -262,7 +322,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -274,7 +334,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -286,7 +346,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -298,7 +358,7 @@
    "source": "Government of Alberta",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "6+ years of experience",
    "description": ""
   },
@@ -370,7 +430,7 @@
    "source": "Job Bank",
    "posted": "2026-12-20",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -406,8 +466,20 @@
    "source": "Job Bank",
    "posted": "2026-12-18",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51016613",
+   "title": "mechanical engineer",
+   "employer": "ADECCO",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016613",
+   "source": "Job Bank",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "P.Eng required",
    "description": ""
   },
   {
@@ -430,7 +502,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -442,7 +514,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -454,7 +526,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -478,7 +550,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -490,7 +562,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -502,7 +574,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -514,7 +586,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -538,7 +610,7 @@
    "source": "Job Bank",
    "posted": "2026-12-15",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -562,7 +634,7 @@
    "source": "Job Bank",
    "posted": "2026-12-15",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -598,7 +670,7 @@
    "source": "Job Bank",
    "posted": "2026-12-13",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -610,7 +682,7 @@
    "source": "Job Bank",
    "posted": "2026-12-12",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "4+ years of experience",
    "description": ""
   },
@@ -634,7 +706,7 @@
    "source": "Job Bank",
    "posted": "2026-12-11",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -646,7 +718,7 @@
    "source": "Job Bank",
    "posted": "2026-12-10",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -658,7 +730,7 @@
    "source": "Job Bank",
    "posted": "2026-12-10",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -670,7 +742,7 @@
    "source": "Job Bank",
    "posted": "2026-12-09",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -682,7 +754,7 @@
    "source": "Job Bank",
    "posted": "2026-12-08",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -694,7 +766,7 @@
    "source": "Job Bank",
    "posted": "2026-12-08",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -706,7 +778,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -718,7 +790,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -742,7 +814,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -754,8 +826,20 @@
    "source": "Job Bank",
    "posted": "2026-12-06",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-50875126",
+   "title": "computer systems engineer",
+   "employer": "PCL Construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875126",
+   "source": "Job Bank",
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "3+ years of experience",
    "description": ""
   },
   {
@@ -766,7 +850,7 @@
    "source": "Job Bank",
    "posted": "2026-12-05",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -778,7 +862,7 @@
    "source": "Job Bank",
    "posted": "2026-12-03",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -790,7 +874,7 @@
    "source": "Job Bank",
    "posted": "2026-12-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -802,8 +886,20 @@
    "source": "Job Bank",
    "posted": "2026-12-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "P.Eng required",
+   "description": ""
+  },
+  {
+   "id": "jobbank-50848635",
+   "title": "construction project engineer",
+   "employer": "Coastal Enterprises",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50848635",
+   "source": "Job Bank",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "skip": "3+ years of experience",
    "description": ""
   },
   {
@@ -838,7 +934,7 @@
    "source": "Job Bank",
    "posted": "2026-12-01",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -850,7 +946,7 @@
    "source": "Job Bank",
    "posted": "2026-12-01",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -862,7 +958,7 @@
    "source": "Job Bank",
    "posted": "2026-11-27",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -886,7 +982,7 @@
    "source": "Job Bank",
    "posted": "2026-11-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -898,7 +994,7 @@
    "source": "Job Bank",
    "posted": "2026-11-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -910,7 +1006,7 @@
    "source": "Job Bank",
    "posted": "2026-11-20",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -922,7 +1018,7 @@
    "source": "Job Bank",
    "posted": "2026-11-19",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -934,7 +1030,7 @@
    "source": "Job Bank",
    "posted": "2026-11-19",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -946,7 +1042,7 @@
    "source": "Job Bank",
    "posted": "2026-11-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -958,7 +1054,7 @@
    "source": "Job Bank",
    "posted": "2026-11-04",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -970,7 +1066,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -982,7 +1078,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -994,7 +1090,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "skip": "3+ years of experience",
    "description": ""
   }

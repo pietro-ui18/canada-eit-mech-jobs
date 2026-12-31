@@ -1,6 +1,6 @@
 # Piping, pressure equipment & energy jobs in Canada
 
-3 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
+3 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
 
 [Quebec (2)](#quebec) · [Ontario (1)](#ontario)
 

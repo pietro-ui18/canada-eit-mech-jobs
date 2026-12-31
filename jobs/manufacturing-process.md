@@ -1,8 +1,8 @@
 # Manufacturing & process jobs in Canada
 
-12 open postings, updated 2026-12-30. Grouped by province, newest first. [Back to all jobs](../README.md)
+14 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
 
-[Ontario (6)](#ontario) · [Quebec (4)](#quebec) · [Alberta (2)](#alberta)
+[Ontario (7)](#ontario) · [Quebec (5)](#quebec) · [Alberta (2)](#alberta)
 
 ## Ontario
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50982130) | Donmac Precision Machining Inc. | Foxboro, ON | ~$49k/yr | – | Not stated | 2026-12-23 |
 | [industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50968278) | EllisDon | Mississauga, ON | ~$75k/yr | – | Not stated | 2026-12-20 |
+| [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51016638) | Astra North Infoteck Inc. | Mississauga, ON | ~$120k/yr | – | Not stated | 2026-12-17 |
 | [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985205) | Astra North Infoteck Inc. | Mississauga, ON | ~$120k/yr | – | Not stated | 2026-12-17 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50939221) | Parklane Mechanical Acoustics | Oakville, ON | ~$85k/yr | – | Not stated | 2026-12-16 |
 | [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50974173) | Mercor | Toronto, ON | ~$58k/yr | – | Not stated | 2026-12-13 |
@@ -19,6 +20,7 @@
 
 | Job | Employer | Location | Salary | Experience | Licence | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/51016818) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-31 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50994320) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-26 |
 | [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935946) | Automatech robotik inc. | Saint-Apollinaire, QC | ~$60k/yr | – | Not stated | 2026-12-16 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50933256) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-15 |
