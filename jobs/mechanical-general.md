@@ -1,6 +1,6 @@
 # Mechanical engineer & EIT roles jobs in Canada
 
-10 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
+10 open postings, updated 2027-01-01. Grouped by province, newest first. [Back to all jobs](../README.md)
 
 [Quebec (4)](#quebec) · [Ontario (3)](#ontario) · [Alberta (1)](#alberta) · [British Columbia (1)](#british-columbia) · [Saskatchewan (1)](#saskatchewan)
 

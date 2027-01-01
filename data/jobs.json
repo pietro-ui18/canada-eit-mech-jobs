@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "count": 63,
+ "updated": "2027-01-01",
+ "count": 60,
  "fields": {
   "mechanical-general": "Mechanical engineer & EIT roles",
   "design-product": "Design, product & aerospace",
@@ -26,7 +26,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -56,7 +56,7 @@
     "project-field-test"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 20.51,
    "salary_max": 72.12,
    "salary_unit": "HOUR",
@@ -89,7 +89,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 102000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -132,7 +132,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 33.0,
    "salary_max": 38.0,
    "salary_unit": "HOUR",
@@ -161,7 +161,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 25.0,
    "salary_unit": "HOUR",
    "hours": "40 hours per week",
@@ -196,7 +196,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 18.0,
    "salary_max": 25.0,
    "salary_unit": "HOUR",
@@ -224,7 +224,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 105000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -255,7 +255,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -285,7 +285,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 28.85,
    "salary_max": 40.86,
    "salary_unit": "HOUR",
@@ -313,7 +313,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 36.54,
    "salary_unit": "HOUR",
    "hours": "40 hours per week",
@@ -343,7 +343,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -405,7 +405,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 47.0,
    "salary_unit": "HOUR",
    "hours": "37.5 hours per week",
@@ -445,7 +445,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 25.0,
    "salary_max": 35.0,
    "salary_unit": "HOUR",
@@ -467,6 +467,38 @@
    "description": "Manufacturing Engineer (Metallurgy ? Mechanical ? Metrology ? Methodology) *MUST HAVE EXPERIENCE IN A MACHINING ENVIRONMENT.* Well-rounded, hands-on leader ? Precision production machining ? Feasibility to proof-out to production ? if you build processes that are controlled, repeatable and teachable, we should talk. *Position Details* \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ *YOUR SKILLS:* * *JOB FEASIBILITY, MATERIALS AND TECHNICAL SPECIFICATIONS* Review customer drawings, GD&T and specifications. Assess manufacturing feasibility, tolerances and risks. Interpret and specify materials, heat treatments and various plating requirements per ASTM, MIL and customer requirements. * *PROCESS DESIGN, DEVELOPMENT AND INITIAL PROVE-OUT* Develop operation sequences, layouts, tooling, fixtures and work instructions. Prove out and validate processes, establish control limits, and transfer repeatable processes to production personnel. * *QUALITY ENGINEERING, INSPECTION AND CMM PROGRAMMING* Develop inspection plans, sampling plans and CMM programs. Ensure inspection plans are followed and reports completed. Perform first article inspections, analyze SPC data and resolve non-conformances. Maintain inspection equipment, calibration and quality records. * *ORGANIZATION, TRAINING AND PEOPLE DEVELOPMENT* Maintain high standards of housekeeping and organization. Train and cross-train staff, develop technical skills and support production. Investigate problems, implement corrective actions and drive continuous improvement. * *QUALITY SYSTEMS AND CERTIFICATION* Collaborate with management and third-party specialists to further develop our ISO 9001 quality management system and achieve AS9100 certification. Focus on integrating industry requirements into practical, repeatable manufacturing processes and supporting documentation. *WHO IS DONMAC* We are a niche manufacturing business with BIG customers. For almost 40 years we have been supplying mission critical components to trusted partners in various industries that put quality first ? medical, aerospace and defence. We have a variety of CNC lathes and custom-built manufacturing equipment that produce high quality, high quantity components with intricate levels of detail. Our customers entrust us to provide them with repeatable solutions to help ensure their global products never fail. *WHO YOU ARE* We are looking for a well-rounded, hands-on leader with experience in precision production machining. This position combines the responsibilities of various engineering disciplines as well as hands-on responsibilities in our QC lab and state of the art equipment. You will take jobs from feasibility through process design, initial proof-out and validation, ensuring inspection requirements are met, customer specifications are satisfied and processes are successfully transferred to production. Exceptional organization, technical documentation, analytical and computer skills are essential. Continuous improvement and knowledge transfer are important to our shop culture. Your success will be measured by your ability to develop controlled, repeatable, teachable and transferable processes that do not depend on one individual. *HOW WE COLLABORATE* Work closely with management, production, quality, customers and suppliers to resolve technical issues and improve manufacturing processes. Be comfortable switching between engineering, hands-on shop-floor support, QC management and inspection. Collaborate with external industry specialists to expand our manufacturing capabilities, improve internal systems and support aerospace certification initiatives. *ZERO DEFECTS SHIPPED IS #1 PRIORITY* *WHAT?S IN IT FOR YOU* * Monday ? Friday schedule. NO continental shift. Overtime is available. * Competitive wages. * New equipment, bright, clean building and fr"
   },
   {
+   "id": "jobbank-51018088",
+   "source": "Job Bank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018088",
+   "title": "industrial engineer",
+   "employer": "Cam Tran",
+   "city": "East Colborne",
+   "province": "ON",
+   "salary_text": "$80,000.00 to $100,000.00 annually",
+   "posted": "2026-12-22",
+   "work_location": "on-site",
+   "fields": [
+    "manufacturing-process"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "salary_min": 80000.0,
+   "salary_max": 100000.0,
+   "salary_unit": "YEAR",
+   "employment_terms": "Full time",
+   "expires": "2027-01-07",
+   "skills": [
+    "ERP (SAP)",
+    "Lean / Six Sigma",
+    "Project management",
+    "Professional designation (EIT / P.Eng)"
+   ],
+   "annual_salary_min": 80000,
+   "licence": "eit",
+   "years_min": null,
+   "description": "<p><strong>Job Title: </strong>Industrial Engineer</p><p><strong>Department: </strong>Manufacturing Services (Industrial Engineering)</p><p><strong>Work Location: </strong>Colborne, ON (home plant), with regular support to Cobourg, Spruce Grove and Sackville</p><p><strong>Reports To: </strong>Senior Industrial Engineer</p><p><strong>FLSA Status: </strong>Exempt </p><p></p><p><strong># of Positions:</strong> 1</p><p></p><p><em><strong>This is an active vacancy.</strong></em><em> We are currently recruiting for this position and will be reviewing applications as they are received.</em></p><p></p><p>We are hiring for <strong>one role</strong>, with the flexibility to be based at our<strong> Colborne, ON </strong>location. Occasional travel to our other facilities may be required.</p><p></p><h3><strong>About Cam Tran</strong></h3><p>Cam Tran is a proudly Canadian manufacturer of distribution transformers, with facilities across Ontario, New Brunswick, Nova Scotia and Alberta.</p><p><br>With over 35 years in the utilities industry, we?re known for our <strong>quality, service, and integrity</strong>, supplying major Canadian electrical utilities and continually growing as a leader in the market.</p><p>We offer a clean, safe, and challenging team environment for individuals committed to long-term success and continuous improvement.</p><p></p><p><strong>Position Overview & Purpose</strong></p><p>Improve productivity, manufacturing flow and cost efficiency across CamTran transformer plants. Under the Senior Industrial Engineer, use shop-floor data to optimize processes, layouts, labor standards and capacity while partnering with Production, Engineering, Quality and Maintenance.</p><p></p><p><strong>Responsibilities</strong></p><p><strong>Work Measurement and Standards</strong></p><ul><li>Conduct time studies and work sampling; establish an maintain labor standards, ERP routings and standard hours.</li><li>Audit actual performance and update standards as processes, products and equipment change.</li></ul><p><strong>Process and Flow Improvement</strong></p><ul><li>Map value streams, identify bottlenecks and waste, balance lines to demand, and reduce changeover time and work-in-process.</li><li>Develop standard work, work instructions and visual controls with production teams.</li></ul><p><strong>Layout, Capacity and Cost</strong></p><ul><li>Evaluate plant layouts, workstations, material handling and storage; develop capacity models for staffing, scheduling and expansion.</li><li>Prepare cost and savings estimates and support capital business case, ROI analysis and new process introductions.</li></ul><p><strong>Continuous Improvement</strong></p><ul><li>Lead or facilitate kaizen, 5S, SMED and other Lean initiatives; monitor productivity, efficiency and OEE.</li><li>Report performance and coach operator and supervisors in problem solving and continuous improvement.</li></ul><p></p><p><strong>Safety and Collaboration</strong></p><ul><li>Assess ergonomic risks and incorporate safety and management-of-change reviews into process modifications.</li><li>Coordinate across Production, Engineering, Quality, Maintenance, Purchasing and Planning; share practices across sites and present recommendations to leadership.</li><li>Comply with applicable occupational health and safety requirements and CamTran HSE policies; perform related duties as assigned.</li></ul><p><strong>Requirements</strong></p><p><strong>Education and Qualifications</strong></p><p></p><ul><li>Bachelor?s degree in industrial, Manufacturing or Mechanical Engineering, or an Engineering Technology diploma with equivalent experience.</li><li>P.Eng. or EIT designation (or eligibility) is an asset.</li></ul><p></p><p><strong>Experience</strong></p><ul><li>Bachelor?s degree in industrial, Manufacturing or Mechanical Engineering, or Engineering Technology diploma with equivalent experience; P.Eng./EIT designation or eligibility is an asset.</li><li>2-5 years of industrial/manufacturing en"
+  },
+  {
    "id": "jobbank-51012142",
    "source": "Job Bank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012142",
@@ -481,7 +513,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 70000.0,
    "salary_max": 95000.0,
    "salary_unit": "YEAR",
@@ -517,7 +549,7 @@
     "project-field-test"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 60000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -546,7 +578,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 70000.0,
    "salary_max": 80000.0,
    "salary_unit": "YEAR",
@@ -582,7 +614,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "employment_terms": "Permanent employment Full time",
    "skills": [
     "AutoCAD",
@@ -614,7 +646,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 75000.0,
    "salary_max": 85000.0,
    "salary_unit": "YEAR",
@@ -645,7 +677,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -674,37 +706,11 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 10000.0,
    "salary_unit": "MONTH",
    "employment_terms": "Full time",
    "expires": "2027-01-07",
-   "skills": [],
-   "annual_salary_min": 120000,
-   "licence": "none",
-   "years_min": null,
-   "description": "<b>Job Description</b><br><span id=\"spandesc\"><p class=\"x12ofw9d\"><b>Job Description: VMware Infrastructure Engineer</b><br/></p><p class=\"x12ofw9d\"><b>Job Summary:</b><br/></p><p class=\"x12ofw9d\">We are looking for an experienced VMware Infrastructure Engineer with strong hands-on experience in physical server setup, hardware configuration, and VMware ESXi deployment. The ideal candidate should have experience with server hardware, virtualization technologies, and infrastructure troubleshooting.<br/></p><p class=\"x12ofw9d\"><b>Key Responsibilities &amp; Required Skills</b><br/></p><p class=\"x12ofw9d\">? <b>Server Hardware Setup:</b> Hands-on experience installing, configuring, and troubleshooting physical servers.<br/></p><p class=\"x12ofw9d\">? <b>VMware ESXi:</b> Strong experience installing and configuring VMware ESXi on new physical server hardware (mandatory).<br/></p><p class=\"x12ofw9d\">? <b>Server Management:</b> Familiarity with server monitoring and management tools is an asset.<br/></p><p class=\"x12ofw9d\">? <b>Scripting &amp; Automation:</b> Working knowledge of PowerShell and VMware PowerCLI for infrastructure automation.<br/></p><p class=\"x12ofw9d\">? <b>ITSM Tools:</b> Experience using ITSM tools for incident, change, and task management.<br/></p><p class=\"x12ofw9d\">? <b>Networking:</b> Understanding of server cabling, network connectivity, and basic troubleshooting.<br/></p><p class=\"x12ofw9d\">? <b>VLAN &amp; Switch Configuration:</b> Basic understanding of VLANs and switch configurations to coordinate effectively with network teams and resolve connectivity issues.<br/></p><p class=\"x12ofw9d\"><b>Preferred Qualifications</b><br/></p><p class=\"x12ofw9d\">? Experience supporting infrastructure deployment for new retail store builds.<br/></p><p class=\"x12ofw9d\">? Strong troubleshooting, documentation, and cross-functional collaboration skills.<br/></p><p class=\"x12ofw9d\"><b>Key Priority:</b><br/></p><p class=\"x12ofw9d\">Hands-on experience with physical server hardware setup and VMware ESXi installation/configuration is essential.<br/></p><div><br/></div></span><br/><br><b>Requirements</b><br>Salesforce"
-  },
-  {
-   "id": "jobbank-50985205",
-   "source": "Job Bank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985205",
-   "title": "production engineer",
-   "employer": "Astra North Infoteck Inc.",
-   "city": "Mississauga",
-   "province": "ON",
-   "salary_text": "$10,000.00 monthly",
-   "posted": "2026-12-17",
-   "work_location": "on-site",
-   "fields": [
-    "manufacturing-process"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "salary_min": 10000.0,
-   "salary_unit": "MONTH",
-   "employment_terms": "Full time",
-   "expires": "2026-12-31",
    "skills": [],
    "annual_salary_min": 120000,
    "licence": "none",
@@ -727,7 +733,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -793,7 +799,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 29.0,
    "salary_unit": "HOUR",
    "hours": "40",
@@ -820,7 +826,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_unit": "YEAR",
    "hours": "40",
@@ -848,7 +854,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 25.0,
    "salary_max": 56.41,
    "salary_unit": "HOUR",
@@ -880,7 +886,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -907,7 +913,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -936,7 +942,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 100368.0,
    "salary_max": 125460.0,
    "salary_unit": "YEAR",
@@ -1004,7 +1010,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 57100.0,
    "salary_max": 129000.0,
    "salary_unit": "YEAR",
@@ -1037,7 +1043,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 85000.0,
    "salary_max": 90000.0,
    "salary_unit": "YEAR",
@@ -1070,7 +1076,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 53.85,
    "salary_max": 62.5,
    "salary_unit": "HOUR",
@@ -1102,7 +1108,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 75000.0,
    "salary_max": 100000.0,
    "salary_unit": "YEAR",
@@ -1129,7 +1135,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 81613.0,
    "salary_max": 117050.0,
    "salary_unit": "YEAR",
@@ -1156,7 +1162,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 85000.0,
    "salary_max": 110000.0,
    "salary_unit": "YEAR",
@@ -1183,7 +1189,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 30.0,
    "salary_unit": "HOUR",
    "employment_terms": "Part time",
@@ -1243,7 +1249,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 60000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1277,7 +1283,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 34.0,
    "salary_max": 75.48,
    "salary_unit": "HOUR",
@@ -1310,7 +1316,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 75489.0,
    "salary_max": 102133.0,
    "salary_unit": "YEAR",
@@ -1338,7 +1344,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 24.48,
    "salary_max": 52.88,
    "salary_unit": "HOUR",
@@ -1370,7 +1376,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 65000.0,
    "salary_max": 75000.0,
    "salary_unit": "YEAR",
@@ -1397,7 +1403,7 @@
     "piping-pressure-energy"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 102000.0,
    "salary_max": 122000.0,
    "salary_unit": "YEAR",
@@ -1427,7 +1433,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 95000.0,
    "salary_max": 115000.0,
    "salary_unit": "YEAR",
@@ -1454,7 +1460,7 @@
     "mechanical-general"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 150000.0,
    "salary_max": 170000.0,
    "salary_unit": "YEAR",
@@ -1484,7 +1490,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 102000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -1526,7 +1532,7 @@
     "manufacturing-process"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 20.0,
    "salary_max": 32.0,
    "salary_unit": "HOUR",
@@ -1557,7 +1563,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 33.76,
    "salary_max": 100.0,
    "salary_unit": "HOUR",
@@ -1588,7 +1594,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 165000.0,
    "salary_max": 195000.0,
    "salary_unit": "YEAR",
@@ -1618,7 +1624,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 165000.0,
    "salary_unit": "YEAR",
    "employment_terms": "Full time",
@@ -1647,7 +1653,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 190000.0,
    "salary_max": 222500.0,
    "salary_unit": "YEAR",
@@ -1679,7 +1685,7 @@
     "design-product"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 190000.0,
    "salary_unit": "YEAR",
    "employment_terms": "Full time",
@@ -1696,97 +1702,6 @@
    "description": "<b>Job Description</b><br><span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our \"AI factory\") while we use it. We're looking for someone who has already been where we're trying to go, to help us get there.<br/></p><h3>The role<br/></h3><p>As Principal AI Product Engineer, you're the senior technical authority on PeriMind. Your most important job is setting the product's architecture: deciding how Observe and Govern fit together as one coherent, scalable platform, which foundational choices need to change, and what we should build, consolidate, replace or buy.<br/></p><p>You've built and scaled enterprise software products before, and you know what it takes for a platform to hold up past launch: scale, multi-tenancy, security, and years of change. We need that judgment as we move fast.<br/></p><p>You'll do this inside an AI-native team. We're moving toward a software factory model, where agentic build loops, strong test suites and CI/CD let us ship features in hours. You'll help shape it so the architecture and the factory reinforce each other, and so AI-produced code stays supportable and maintainable. We treat agentic engineering as a discipline, not vibe-coding.<br/></p><p>PeriMind's two core capabilities:<br/></p><ul><li><b>Observe:</b> streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>You'll work closely with the CTO, the Head of Product and our Head of AI, alongside an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You stay hands-on, and you'll help the team grow through teaching and example. This is a complete individual-contributor career destination, not a stepping stone to management.<br/></p><p><b>The kind of question you'll own:</b> PeriMind observes and controls AI through several mechanisms: streaming connectors, an LLM gateway intercept layer, and an endpoint agent. As the platform grows, should they converge, be rebuilt, or be complemented by an acquisition? You'd evaluate the options, lay out the trade-offs and risks, recommend a direction, and lead the foundational engineering to deliver it.<br/></p><h3>What you'll do<br/></h3><ul><li>Set and own PeriMind's product architecture across Observe and Govern.<br/></li><li>Assess whether the foundational design and technology direction fit present and future needs, and lead build-versus-buy and consolidation decisions with the CTO and Head of Product.<br/></li><li>Shape the abstractions the product is built on, working from intent where requirements are still ambiguous.<br/></li><li>Make sure the platform anticipates scale, multi-tenancy, reliability, security and future change.<br/></li><li>Set direction for telemetry and analytics at scale, and for the interception and detection behind shadow AI discovery.<br/></li><li>Help design the architecture, testing and CI/CD foundations that let AI-produced code ship fast and stay maintainable.<br/></li><li>Prototype, design and build foundational components, and take on the hardest problems directl"
   },
   {
-   "id": "jobbank-50985243",
-   "source": "Job Bank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985243",
-   "title": "product engineer",
-   "employer": "Cinchy Inc.",
-   "city": "Toronto",
-   "province": "ON",
-   "salary_text": "$165,000.00 to $195,000.00 annually",
-   "posted": "2026-12-03",
-   "work_location": "on-site",
-   "fields": [
-    "design-product"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "salary_min": 165000.0,
-   "salary_max": 195000.0,
-   "salary_unit": "YEAR",
-   "employment_terms": "Full time",
-   "expires": "2026-12-31",
-   "skills": [
-    "Prototyping / 3D printing",
-    "Reliability methods"
-   ],
-   "annual_salary_min": 165000,
-   "licence": "none",
-   "years_min": null,
-   "description": "<span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. You'd be joining to help us get there, not stepping into a finished machine.<br/></p><h3>The role<br/></h3><p>This is a hands-on role focused on building capabilities. Most of your time goes into designing and shipping PeriMind features. You'll bring a product mindset to that work: understanding the problem, shaping the right abstractions, deciding how the product should behave, and recognizing good design, not just implementing a spec.<br/></p><p>You'll get problem statements, not detailed specs. Each cycle the team takes on a set of goals from the Head of Product, and you'll be trusted to fill in what's missing: explore approaches, make the call on edge cases, and come back with a recommendation. When you have an idea, you can turn it into a working prototype and use it to move the team's decision forward.<br/></p><p>Our team is small and moves with priorities rather than assigning fixed areas. You'll work across:<br/></p><ul><li><b>PeriMind Observe and Govern:</b> telemetry, analytics, traffic interception and runtime policy.<br/></li><li><b>Our internal AI factory:</b> AI-assisted tooling and SDLC automation that speeds up our own delivery.<br/></li></ul><p>We're also moving toward a software factory model, where agentic build loops, strong tests and CI/CD let us ship features in hours. You'll build within it and help make it better.<br/></p><p>You'll join the CTO, the Head of Product, our Head of AI, an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You'll work with our services team when it helps you understand a problem, but this isn't a customer-facing role.<br/></p><p><b>The kind of problem you'll own:</b> customers need a reliable picture of what AI is doing across their environment. The signals arrive from gateways, endpoint agents and platform integrations, in different shapes and volumes. You'd work out what customers actually need to see, prototype a few options, design the telemetry pipeline and analytics behind the right one so they scale across tenants, and lead the build.<br/></p><h3>What you'll do<br/></h3><ul><li>Design, build and ship Observe and Govern capabilities: streaming telemetry, analytics, interception and runtime policy enforcement.<br/></li><li>Take ambiguous problem statements and shape them into the right solution: ask questions, explore options, and make product calls on edge cases.<br/></li><li>Prototype ideas quickly with AI tools and use them to drive team decisions.<br/></li><li>Design for customer success and for the non-functional needs others miss: scale, multi-tenancy, reliability, and future change.<br/></li><li>Look past the default answer an AI tool gives you, and ask whether it's really the best experience for the user.<br/></li><li>Help evolve the software factory, and stay accountable for everything you ship.<br/></li><li>Raise the bar for the team through code reviews, design discussions and mentoring.<br/></li></ul><h3>What you bring<br/></h3><ul><li>Typically 5?8 years building software at a commercial product company (SaaS, platform or security"
-  },
-  {
-   "id": "jobbank-50985213",
-   "source": "Job Bank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985213",
-   "title": "product engineer",
-   "employer": "Cinchy Inc.",
-   "city": "Toronto",
-   "province": "ON",
-   "salary_text": "$165,000.00 annually",
-   "posted": "2026-12-03",
-   "work_location": "on-site",
-   "fields": [
-    "design-product"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "salary_min": 165000.0,
-   "salary_unit": "YEAR",
-   "employment_terms": "Full time",
-   "expires": "2026-12-31",
-   "skills": [
-    "Prototyping / 3D printing",
-    "Reliability methods"
-   ],
-   "annual_salary_min": 165000,
-   "licence": "none",
-   "years_min": null,
-   "description": "<b>Job Description</b><br><span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. You'd be joining to help us get there, not stepping into a finished machine.<br/></p><h3>The role<br/></h3><p>This is a hands-on role focused on building capabilities. Most of your time goes into designing and shipping PeriMind features. You'll bring a product mindset to that work: understanding the problem, shaping the right abstractions, deciding how the product should behave, and recognizing good design, not just implementing a spec.<br/></p><p>You'll get problem statements, not detailed specs. Each cycle the team takes on a set of goals from the Head of Product, and you'll be trusted to fill in what's missing: explore approaches, make the call on edge cases, and come back with a recommendation. When you have an idea, you can turn it into a working prototype and use it to move the team's decision forward.<br/></p><p>Our team is small and moves with priorities rather than assigning fixed areas. You'll work across:<br/></p><ul><li><b>PeriMind Observe and Govern:</b> telemetry, analytics, traffic interception and runtime policy.<br/></li><li><b>Our internal AI factory:</b> AI-assisted tooling and SDLC automation that speeds up our own delivery.<br/></li></ul><p>We're also moving toward a software factory model, where agentic build loops, strong tests and CI/CD let us ship features in hours. You'll build within it and help make it better.<br/></p><p>You'll join the CTO, the Head of Product, our Head of AI, an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You'll work with our services team when it helps you understand a problem, but this isn't a customer-facing role.<br/></p><p><b>The kind of problem you'll own:</b> customers need a reliable picture of what AI is doing across their environment. The signals arrive from gateways, endpoint agents and platform integrations, in different shapes and volumes. You'd work out what customers actually need to see, prototype a few options, design the telemetry pipeline and analytics behind the right one so they scale across tenants, and lead the build.<br/></p><h3>What you'll do<br/></h3><ul><li>Design, build and ship Observe and Govern capabilities: streaming telemetry, analytics, interception and runtime policy enforcement.<br/></li><li>Take ambiguous problem statements and shape them into the right solution: ask questions, explore options, and make product calls on edge cases.<br/></li><li>Prototype ideas quickly with AI tools and use them to drive team decisions.<br/></li><li>Design for customer success and for the non-functional needs others miss: scale, multi-tenancy, reliability, and future change.<br/></li><li>Look past the default answer an AI tool gives you, and ask whether it's really the best experience for the user.<br/></li><li>Help evolve the software factory, and stay accountable for everything you ship.<br/></li><li>Raise the bar for the team through code reviews, design discussions and mentoring.<br/></li></ul><h3>What you bring<br/></h3><ul><li>Typically 5?8 years building software at a commercial product company ("
-  },
-  {
-   "id": "jobbank-50985170",
-   "source": "Job Bank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985170",
-   "title": "product engineer",
-   "employer": "Cinchy Inc.",
-   "city": "Toronto",
-   "province": "ON",
-   "salary_text": "$190,000.00 to $222,500.00 annually",
-   "posted": "2026-12-03",
-   "work_location": "on-site",
-   "fields": [
-    "design-product"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "salary_min": 190000.0,
-   "salary_max": 222500.0,
-   "salary_unit": "YEAR",
-   "employment_terms": "Full time",
-   "expires": "2026-12-31",
-   "skills": [
-    "Machine design",
-    "Prototyping / 3D printing",
-    "Testing / test plans",
-    "Reliability methods"
-   ],
-   "annual_salary_min": 190000,
-   "licence": "none",
-   "years_min": null,
-   "description": "<span id=\"spandesc\"><div><p><b>About Cinchy</b><br/></p><p>Enterprises are putting AI into the hands of every employee faster than they can govern it. Cinchy is building PeriMind, an operational governance layer that lets organizations see what AI is doing, enforce policy as it happens, and prove it behaved.<br/></p><p>Cinchy is a Toronto company that spent a decade governing how banks and government agencies share sensitive data. PeriMind brings that discipline to AI through two capabilities:<br/></p><ul><li><b>Observe:</b> continuous streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>The category is still forming, and we're building our own AI-native way of working (our &quot;AI factory&quot;) while we use it. We're looking for someone who has already been where we're trying to go, to help us get there.<br/></p><h3>The role<br/></h3><p>As Principal AI Product Engineer, you're the senior technical authority on PeriMind. Your most important job is setting the product's architecture: deciding how Observe and Govern fit together as one coherent, scalable platform, which foundational choices need to change, and what we should build, consolidate, replace or buy.<br/></p><p>You've built and scaled enterprise software products before, and you know what it takes for a platform to hold up past launch: scale, multi-tenancy, security, and years of change. We need that judgment as we move fast.<br/></p><p>You'll do this inside an AI-native team. We're moving toward a software factory model, where agentic build loops, strong test suites and CI/CD let us ship features in hours. You'll help shape it so the architecture and the factory reinforce each other, and so AI-produced code stays supportable and maintainable. We treat agentic engineering as a discipline, not vibe-coding.<br/></p><p>PeriMind's two core capabilities:<br/></p><ul><li><b>Observe:</b> streaming connectivity into enterprise AI environments, telemetry ingestion and analytics.<br/></li><li><b>Govern:</b> runtime policy enforcement, shadow AI detection, an endpoint agent, and an LLM gateway intercept layer.<br/></li></ul><p>You'll work closely with the CTO, the Head of Product and our Head of AI, alongside an engineering lead, full-time and contract engineers, and a dedicated DevOps engineer. You stay hands-on, and you'll help the team grow through teaching and example. This is a complete individual-contributor career destination, not a stepping stone to management.<br/></p><p><b>The kind of question you'll own:</b> PeriMind observes and controls AI through several mechanisms: streaming connectors, an LLM gateway intercept layer, and an endpoint agent. As the platform grows, should they converge, be rebuilt, or be complemented by an acquisition? You'd evaluate the options, lay out the trade-offs and risks, recommend a direction, and lead the foundational engineering to deliver it.<br/></p><h3>What you'll do<br/></h3><ul><li>Set and own PeriMind's product architecture across Observe and Govern.<br/></li><li>Assess whether the foundational design and technology direction fit present and future needs, and lead build-versus-buy and consolidation decisions with the CTO and Head of Product.<br/></li><li>Shape the abstractions the product is built on, working from intent where requirements are still ambiguous.<br/></li><li>Make sure the platform anticipates scale, multi-tenancy, reliability, security and future change.<br/></li><li>Set direction for telemetry and analytics at scale, and for the interception and detection behind shadow AI discovery.<br/></li><li>Help design the architecture, testing and CI/CD foundations that let AI-produced code ship fast and stay maintainable.<br/></li><li>Prototype, design and build foundational components, and take on the hardest problems directly.<br/></li><li>"
-  },
-  {
    "id": "general-motors-JR-202621746",
    "source": "General Motors",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/System-Architect---Brake-and-Thermal-HIL_JR-202621746",
@@ -1801,7 +1716,7 @@
    ],
    "system": "workday",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "work_location": "hybrid",
    "expires": "2027-01-14",
    "employment_terms": "Full time",
@@ -1836,7 +1751,7 @@
    ],
    "system": "successfactors",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skills": [
     "Excel",
     "Safety tickets (H2S / WHMIS / first aid)",
@@ -1894,7 +1809,7 @@
     "hvac-building"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",
@@ -1928,7 +1843,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 100000.0,
    "salary_max": 140000.0,
    "salary_unit": "YEAR",
@@ -1964,7 +1879,7 @@
     "reliability-maintenance"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "salary_min": 110000.0,
    "salary_unit": "YEAR",
    "hours": "40 hours per week",

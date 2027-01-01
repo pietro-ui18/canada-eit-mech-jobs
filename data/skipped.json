@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-31",
- "count": 91,
+ "updated": "2027-01-01",
+ "count": 96,
  "jobs": [
+  {
+   "id": "jobbank-51017838",
+   "title": "technical sales specialist",
+   "employer": "Stittsville Flooring",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51017838",
+   "source": "Job Bank",
+   "posted": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "skip": "does not mention mechanical",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51017150",
+   "title": "sales engineer - technical support",
+   "employer": "SolutionStack",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51017150",
+   "source": "Job Bank",
+   "posted": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51016998",
+   "title": "manufacturing engineer",
+   "employer": "Ice River Springs Water Co. Inc.",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016998",
+   "source": "Job Bank",
+   "posted": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "skip": "P.Eng required",
+   "description": ""
+  },
   {
    "id": "jobbank-51016142",
    "title": "engineer, manufacturing",
@@ -10,7 +46,7 @@
    "source": "Job Bank",
    "posted": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -22,7 +58,7 @@
    "source": "Job Bank",
    "posted": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -34,7 +70,7 @@
    "source": "Job Bank",
    "posted": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -46,7 +82,7 @@
    "source": "Job Bank",
    "posted": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -58,7 +94,7 @@
    "source": "Job Bank",
    "posted": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -70,7 +106,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -82,7 +118,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -94,7 +130,7 @@
    "source": "Job Bank",
    "posted": "2026-12-29",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -106,7 +142,7 @@
    "source": "Job Bank",
    "posted": "2026-12-28",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -118,7 +154,7 @@
    "source": "Job Bank",
    "posted": "2026-12-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -130,7 +166,7 @@
    "source": "Job Bank",
    "posted": "2026-12-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -154,7 +190,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -166,7 +202,7 @@
    "source": "Job Bank",
    "posted": "2026-12-24",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -190,7 +226,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -202,7 +238,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -214,7 +250,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "4+ years of experience",
    "description": ""
   },
@@ -238,7 +274,7 @@
    "source": "Job Bank",
    "posted": "2026-12-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -286,7 +322,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -322,7 +358,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -334,7 +370,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -346,7 +382,7 @@
    "source": "Job Bank",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -358,7 +394,7 @@
    "source": "Government of Alberta",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "6+ years of experience",
    "description": ""
   },
@@ -370,7 +406,7 @@
    "source": "General Motors",
    "posted": "2026-12-22",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -430,7 +466,7 @@
    "source": "Job Bank",
    "posted": "2026-12-20",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -466,7 +502,7 @@
    "source": "Job Bank",
    "posted": "2026-12-18",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -478,7 +514,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -502,7 +538,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -514,7 +550,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -526,7 +562,7 @@
    "source": "Job Bank",
    "posted": "2026-12-17",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -540,6 +576,18 @@
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
    "skip": "5+ years of experience",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51018332",
+   "title": "mechanical engineer",
+   "employer": "City of Calgary",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018332",
+   "source": "Job Bank",
+   "posted": "2026-12-16",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "skip": "P.Eng required",
    "description": ""
   },
   {
@@ -562,7 +610,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -574,7 +622,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -586,7 +634,7 @@
    "source": "Job Bank",
    "posted": "2026-12-16",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -610,7 +658,7 @@
    "source": "Job Bank",
    "posted": "2026-12-15",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -634,7 +682,7 @@
    "source": "Job Bank",
    "posted": "2026-12-15",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -670,7 +718,7 @@
    "source": "Job Bank",
    "posted": "2026-12-13",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -682,7 +730,7 @@
    "source": "Job Bank",
    "posted": "2026-12-12",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "4+ years of experience",
    "description": ""
   },
@@ -706,7 +754,7 @@
    "source": "Job Bank",
    "posted": "2026-12-11",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -718,7 +766,7 @@
    "source": "Job Bank",
    "posted": "2026-12-10",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -730,8 +778,20 @@
    "source": "Job Bank",
    "posted": "2026-12-10",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
+   "description": ""
+  },
+  {
+   "id": "jobbank-51018568",
+   "title": "automation engineer",
+   "employer": "STACK IT Recruitment",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018568",
+   "source": "Job Bank",
+   "posted": "2026-12-09",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "skip": "5+ years of experience",
    "description": ""
   },
   {
@@ -742,7 +802,7 @@
    "source": "Job Bank",
    "posted": "2026-12-09",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -754,7 +814,7 @@
    "source": "Job Bank",
    "posted": "2026-12-08",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -766,7 +826,7 @@
    "source": "Job Bank",
    "posted": "2026-12-08",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -778,7 +838,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -790,7 +850,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -814,7 +874,7 @@
    "source": "Job Bank",
    "posted": "2026-12-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -826,7 +886,7 @@
    "source": "Job Bank",
    "posted": "2026-12-06",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -838,7 +898,7 @@
    "source": "Job Bank",
    "posted": "2026-12-05",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -850,7 +910,7 @@
    "source": "Job Bank",
    "posted": "2026-12-05",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -862,7 +922,7 @@
    "source": "Job Bank",
    "posted": "2026-12-03",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -886,7 +946,7 @@
    "source": "Job Bank",
    "posted": "2026-12-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "P.Eng required",
    "description": ""
   },
@@ -910,7 +970,7 @@
    "source": "Dow",
    "posted": "2026-12-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -958,7 +1018,7 @@
    "source": "Job Bank",
    "posted": "2026-11-27",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -982,7 +1042,7 @@
    "source": "Job Bank",
    "posted": "2026-11-26",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -994,7 +1054,7 @@
    "source": "Job Bank",
    "posted": "2026-11-23",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -1006,7 +1066,7 @@
    "source": "Job Bank",
    "posted": "2026-11-20",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "does not mention mechanical",
    "description": ""
   },
@@ -1018,7 +1078,7 @@
    "source": "Job Bank",
    "posted": "2026-11-19",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -1030,7 +1090,7 @@
    "source": "Job Bank",
    "posted": "2026-11-19",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -1042,7 +1102,7 @@
    "source": "Job Bank",
    "posted": "2026-11-07",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -1054,7 +1114,7 @@
    "source": "Job Bank",
    "posted": "2026-11-04",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -1066,7 +1126,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   },
@@ -1078,7 +1138,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "5+ years of experience",
    "description": ""
   },
@@ -1090,7 +1150,7 @@
    "source": "Job Bank",
    "posted": "2026-11-02",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "skip": "3+ years of experience",
    "description": ""
   }

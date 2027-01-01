@@ -1,8 +1,8 @@
 # Design, product & aerospace jobs in Canada
 
-33 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
+30 open postings, updated 2027-01-01. Grouped by province, newest first. [Back to all jobs](../README.md)
 
-[Ontario (13)](#ontario) · [British Columbia (6)](#british-columbia) · [Nova Scotia (5)](#nova-scotia) · [Alberta (3)](#alberta) · [Quebec (3)](#quebec) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
+[Ontario (10)](#ontario) · [British Columbia (6)](#british-columbia) · [Nova Scotia (5)](#nova-scotia) · [Alberta (3)](#alberta) · [Quebec (3)](#quebec) · [Various locations (1)](#various-locations) · [Manitoba (1)](#manitoba) · [Northwest Territories (1)](#northwest-territories)
 
 ## Ontario
 
@@ -17,9 +17,6 @@
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51016648) | Cinchy Inc. | Toronto, ON | ~$165k/yr | – | Not stated | 2026-12-03 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51016603) | Cinchy Inc. | Toronto, ON | ~$190k/yr | – | Not stated | 2026-12-03 |
 | [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51011813) | Cinchy Inc. | Toronto, ON | ~$190k/yr | – | Not stated | 2026-12-03 |
-| [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985243) | Cinchy Inc. | Toronto, ON | ~$165k/yr | – | Not stated | 2026-12-03 |
-| [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985213) | Cinchy Inc. | Toronto, ON | ~$165k/yr | – | Not stated | 2026-12-03 |
-| [product engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985170) | Cinchy Inc. | Toronto, ON | ~$190k/yr | – | Not stated | 2026-12-03 |
 | [AME (aircraft maintenance engineer), mechanical systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50842696) | Ontario Public Service | Sault Ste. Marie, ON | ~$113k/yr | – | Not stated | 2026-11-30 |
 
 ## British Columbia

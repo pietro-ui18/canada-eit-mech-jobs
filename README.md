@@ -24,13 +24,13 @@ Most job boards make you read every posting to find out whether it wants a licen
 
 <!-- JOBS:START -->
 
-**63 open postings** · 1 say EITs are welcome · updated 2026-12-31
+**60 open postings** · 2 say EITs are welcome · updated 2027-01-01
 
 | Field | Open jobs | Full list |
 | --- | --- | --- |
-| **Jobs that say EITs are welcome** | 1 | [jobs/eit-welcome.md](jobs/eit-welcome.md) |
+| **Jobs that say EITs are welcome** | 2 | [jobs/eit-welcome.md](jobs/eit-welcome.md) |
 | Mechanical engineer & EIT roles | 10 | [jobs/mechanical-general.md](jobs/mechanical-general.md) |
-| Design, product & aerospace | 33 | [jobs/design-product.md](jobs/design-product.md) |
+| Design, product & aerospace | 30 | [jobs/design-product.md](jobs/design-product.md) |
 | Manufacturing & process | 14 | [jobs/manufacturing-process.md](jobs/manufacturing-process.md) |
 | Reliability, maintenance & integrity | 11 | [jobs/reliability-maintenance.md](jobs/reliability-maintenance.md) |
 | Piping, pressure equipment & energy | 3 | [jobs/piping-pressure-energy.md](jobs/piping-pressure-energy.md) |
@@ -39,7 +39,7 @@ Most job boards make you read every posting to find out whether it wants a licen
 
 A job can sit in more than one field, so the fields add up to more than the total.
 
-By province: Ontario 25 · Quebec 15 · British Columbia 8 · Alberta 6 · Nova Scotia 5 · Manitoba 1 · Northwest Territories 1 · Saskatchewan 1 · Various locations 1
+By province: Ontario 22 · Quebec 15 · British Columbia 8 · Alberta 6 · Nova Scotia 5 · Manitoba 1 · Northwest Territories 1 · Saskatchewan 1 · Various locations 1
 
 ### Mechanical engineer & EIT roles
 
@@ -78,7 +78,7 @@ By province: Ontario 25 · Quebec 15 · British Columbia 8 · Alberta 6 · Nova 
 | [robotics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935940) | Automatech robotik inc. | Saint-Apollinaire, QC | ~$65k/yr | – | Not stated | 2026-12-16 |
 | [aircraft maintenance engineer (AME) (except avionics)](https://www.jobbank.gc.ca/jobsearch/jobposting/50935443) | Cascade Aerospace Inc. | Abbotsford, BC | ~$49k/yr | – | Not stated | 2026-12-16 |
 
-[All 33 in this field →](jobs/design-product.md)
+[All 30 in this field →](jobs/design-product.md)
 
 ### Manufacturing & process
 
@@ -87,9 +87,9 @@ By province: Ontario 25 · Quebec 15 · British Columbia 8 · Alberta 6 · Nova 
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/51016818) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-31 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50994320) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-26 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50982130) | Donmac Precision Machining Inc. | Foxboro, ON | ~$49k/yr | – | Not stated | 2026-12-23 |
+| [industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51018088) | Cam Tran | East Colborne, ON | ~$80k/yr | – | EIT welcome | 2026-12-22 |
 | [industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50968278) | EllisDon | Mississauga, ON | ~$75k/yr | – | Not stated | 2026-12-20 |
 | [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/51016638) | Astra North Infoteck Inc. | Mississauga, ON | ~$120k/yr | – | Not stated | 2026-12-17 |
-| [production engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50985205) | Astra North Infoteck Inc. | Mississauga, ON | ~$120k/yr | – | Not stated | 2026-12-17 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50939221) | Parklane Mechanical Acoustics | Oakville, ON | ~$85k/yr | – | Not stated | 2026-12-16 |
 | [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50935946) | Automatech robotik inc. | Saint-Apollinaire, QC | ~$60k/yr | – | Not stated | 2026-12-16 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50933256) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | – | Not stated | 2026-12-15 |

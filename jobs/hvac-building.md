@@ -1,6 +1,6 @@
 # HVAC & building mechanical jobs in Canada
 
-7 open postings, updated 2026-12-31. Grouped by province, newest first. [Back to all jobs](../README.md)
+7 open postings, updated 2027-01-01. Grouped by province, newest first. [Back to all jobs](../README.md)
 
 [Ontario (4)](#ontario) · [Alberta (2)](#alberta) · [British Columbia (1)](#british-columbia)
 
